@@ -1,14 +1,24 @@
 {
-  "generated_at": "2026-11-28T21:32:25+09:00",
+  "generated_at": "2026-11-29T12:31:16+09:00",
   "source": "Threads @car_voice_japan 公式インサイト取り込み",
   "followers": 103,
   "latest": [
     {
+      "id": "18148958995603725",
+      "title": "車を買って後悔したこと、正直ありますか？",
+      "posted_at": "2026-11-29 11:23",
+      "views": 84,
+      "replies": 0,
+      "likes": 0,
+      "url": "https://www.threads.net/t/18148958995603725",
+      "lounge": "オーナーの声"
+    },
+    {
       "id": "18135735643818052",
       "title": "初めて買った車、覚えてますか？",
       "posted_at": "2026-11-28 20:11",
-      "views": 209,
-      "replies": 4,
+      "views": 269,
+      "replies": 12,
       "likes": 0,
       "url": "https://www.threads.net/t/18135735643818052",
       "lounge": "オーナーの声"
@@ -17,7 +27,7 @@
       "id": "17982243338921102",
       "title": "カムリはアメリカ製になって、3年ぶりに帰ってきます。",
       "posted_at": "2026-11-28 08:00",
-      "views": 532,
+      "views": 648,
       "replies": 4,
       "likes": 3,
       "url": "https://www.threads.net/t/17982243338921102",
@@ -27,7 +37,7 @@
       "id": "18649873486051055",
       "title": "シエンタ、最上級は340万円。先代から乗り換えた人、正直どうですか？",
       "posted_at": "2026-11-27 07:58",
-      "views": 1968,
+      "views": 1995,
       "replies": 4,
       "likes": 4,
       "url": "https://www.threads.net/t/18649873486051055",
@@ -37,7 +47,7 @@
       "id": "18097706111676976",
       "title": "BYDのSUV、似すぎてEUで販売禁止になりました。",
       "posted_at": "2026-11-26 08:00",
-      "views": 1285,
+      "views": 1293,
       "replies": 16,
       "likes": 3,
       "url": "https://www.threads.net/t/18097706111676976",
@@ -47,30 +57,21 @@
       "id": "18119639798122535",
       "title": "抽選に外れた人、チャンスです。MTのWRX、548万円で買えます。",
       "posted_at": "2026-11-25 08:01",
-      "views": 1046,
+      "views": 1049,
       "replies": 12,
       "likes": 10,
       "url": "https://www.threads.net/t/18119639798122535",
       "lounge": "スーパーカー・スポーツ"
-    },
-    {
-      "id": "18122904551052718",
-      "title": "Gクラス、5年で95%残る。外車の値落ち、思い込みです。",
-      "posted_at": "2026-11-24 08:01",
-      "views": 48,
-      "replies": 0,
-      "likes": 0,
-      "url": "https://www.threads.net/t/18122904551052718",
-      "lounge": "日本車vs輸入車"
     }
   ],
   "lounges": [
     {
       "name": "オーナーの声",
-      "post_count": 45,
-      "total_views": 332550,
-      "total_replies": 880,
+      "post_count": 46,
+      "total_views": 332725,
+      "total_replies": 887,
       "posts": [
+        "18148958995603725",
         "18135735643818052",
         "18097706111676976",
         "18009250949990759",
@@ -121,7 +122,7 @@
     {
       "name": "日本車vs輸入車",
       "post_count": 3,
-      "total_views": 47583,
+      "total_views": 47588,
       "total_replies": 761,
       "posts": [
         "18122904551052718",
@@ -132,8 +133,8 @@
     {
       "name": "ジムニー",
       "post_count": 6,
-      "total_views": 38062,
-      "total_replies": 320,
+      "total_views": 38065,
+      "total_replies": 319,
       "posts": [
         "18121680520967719",
         "18154370200536834",
@@ -146,7 +147,7 @@
     {
       "name": "光岡",
       "post_count": 1,
-      "total_views": 13635,
+      "total_views": 13637,
       "total_replies": 249,
       "posts": [
         "18154579591553281"
@@ -155,8 +156,8 @@
     {
       "name": "スーパーカー・スポーツ",
       "post_count": 5,
-      "total_views": 22387,
-      "total_replies": 185,
+      "total_views": 22395,
+      "total_replies": 189,
       "posts": [
         "18119639798122535",
         "18095543639693449",
@@ -168,7 +169,7 @@
     {
       "name": "ミニバン・ファミリー",
       "post_count": 6,
-      "total_views": 113026,
+      "total_views": 113053,
       "total_replies": 153,
       "posts": [
         "18649873486051055",
@@ -182,7 +183,7 @@
     {
       "name": "軽自動車",
       "post_count": 9,
-      "total_views": 46230,
+      "total_views": 46234,
       "total_replies": 147,
       "posts": [
         "17895241377615726",
@@ -199,7 +200,7 @@
     {
       "name": "セダン・その他",
       "post_count": 2,
-      "total_views": 26061,
+      "total_views": 26179,
       "total_replies": 83,
       "posts": [
         "17982243338921102",
@@ -209,7 +210,7 @@
     {
       "name": "EV・テスラ",
       "post_count": 5,
-      "total_views": 76728,
+      "total_views": 76730,
       "total_replies": 73,
       "posts": [
         "18120958892021342",
@@ -222,7 +223,7 @@
     {
       "name": "SUV・クロカン",
       "post_count": 2,
-      "total_views": 3448,
+      "total_views": 3450,
       "total_replies": 8,
       "posts": [
         "18098518094651580",
@@ -232,7 +233,7 @@
     {
       "name": "車中泊・バン",
       "post_count": 2,
-      "total_views": 181,
+      "total_views": 183,
       "total_replies": 0,
       "posts": [
         "17909641854668354",
