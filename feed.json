@@ -1,13 +1,23 @@
 {
-  "generated_at": "2026-11-29T12:31:16+09:00",
+  "generated_at": "2026-11-29T21:31:29.563093+09:00",
   "source": "Threads @car_voice_japan 公式インサイト取り込み",
   "followers": 103,
   "latest": [
     {
+      "id": "18126449614931753",
+      "title": "この内装、どの車でしょう？",
+      "posted_at": "2026-11-29 20:01",
+      "views": 526,
+      "replies": 0,
+      "likes": 0,
+      "url": "https://www.threads.net/t/18126449614931753",
+      "lounge": "オーナーの声"
+    },
+    {
       "id": "18148958995603725",
       "title": "車を買って後悔したこと、正直ありますか？",
       "posted_at": "2026-11-29 11:23",
-      "views": 84,
+      "views": 93,
       "replies": 0,
       "likes": 0,
       "url": "https://www.threads.net/t/18148958995603725",
@@ -17,7 +27,7 @@
       "id": "18135735643818052",
       "title": "初めて買った車、覚えてますか？",
       "posted_at": "2026-11-28 20:11",
-      "views": 269,
+      "views": 278,
       "replies": 12,
       "likes": 0,
       "url": "https://www.threads.net/t/18135735643818052",
@@ -27,7 +37,7 @@
       "id": "17982243338921102",
       "title": "カムリはアメリカ製になって、3年ぶりに帰ってきます。",
       "posted_at": "2026-11-28 08:00",
-      "views": 648,
+      "views": 653,
       "replies": 4,
       "likes": 3,
       "url": "https://www.threads.net/t/17982243338921102",
@@ -37,7 +47,7 @@
       "id": "18649873486051055",
       "title": "シエンタ、最上級は340万円。先代から乗り換えた人、正直どうですか？",
       "posted_at": "2026-11-27 07:58",
-      "views": 1995,
+      "views": 2004,
       "replies": 4,
       "likes": 4,
       "url": "https://www.threads.net/t/18649873486051055",
@@ -47,30 +57,21 @@
       "id": "18097706111676976",
       "title": "BYDのSUV、似すぎてEUで販売禁止になりました。",
       "posted_at": "2026-11-26 08:00",
-      "views": 1293,
+      "views": 1297,
       "replies": 16,
       "likes": 3,
       "url": "https://www.threads.net/t/18097706111676976",
       "lounge": "オーナーの声"
-    },
-    {
-      "id": "18119639798122535",
-      "title": "抽選に外れた人、チャンスです。MTのWRX、548万円で買えます。",
-      "posted_at": "2026-11-25 08:01",
-      "views": 1049,
-      "replies": 12,
-      "likes": 10,
-      "url": "https://www.threads.net/t/18119639798122535",
-      "lounge": "スーパーカー・スポーツ"
     }
   ],
   "lounges": [
     {
       "name": "オーナーの声",
-      "post_count": 46,
-      "total_views": 332725,
-      "total_replies": 887,
+      "post_count": 47,
+      "total_views": 333278,
+      "total_replies": 886,
       "posts": [
+        "18126449614931753",
         "18148958995603725",
         "18135735643818052",
         "18097706111676976",
@@ -122,7 +123,7 @@
     {
       "name": "日本車vs輸入車",
       "post_count": 3,
-      "total_views": 47588,
+      "total_views": 47590,
       "total_replies": 761,
       "posts": [
         "18122904551052718",
@@ -169,7 +170,7 @@
     {
       "name": "ミニバン・ファミリー",
       "post_count": 6,
-      "total_views": 113053,
+      "total_views": 113063,
       "total_replies": 153,
       "posts": [
         "18649873486051055",
@@ -200,7 +201,7 @@
     {
       "name": "セダン・その他",
       "post_count": 2,
-      "total_views": 26179,
+      "total_views": 26185,
       "total_replies": 83,
       "posts": [
         "17982243338921102",
@@ -210,7 +211,7 @@
     {
       "name": "EV・テスラ",
       "post_count": 5,
-      "total_views": 76730,
+      "total_views": 76731,
       "total_replies": 73,
       "posts": [
         "18120958892021342",
@@ -243,41 +244,6 @@
   ],
   "queue": [
     {
-      "date": "2026-11-25",
-      "weekday": "水",
-      "title": "抽選に外れた人、チャンスです。MTのWRX、548万円で買えます。",
-      "status": "booked",
-      "media": "video"
-    },
-    {
-      "date": "2026-11-26",
-      "weekday": "木",
-      "title": "BYDのSUV、似すぎてEUで販売禁止になりました。",
-      "status": "booked",
-      "media": "text"
-    },
-    {
-      "date": "2026-11-27",
-      "weekday": "金",
-      "title": "シエンタ、最上級は340万円。先代から乗り換えた人、正直どうですか？",
-      "status": "booked",
-      "media": "video"
-    },
-    {
-      "date": "2026-11-28",
-      "weekday": "土",
-      "title": "カムリはアメリカ製になって、3年ぶりに帰ってきます。",
-      "status": "booked",
-      "media": "text"
-    },
-    {
-      "date": "2026-11-29",
-      "weekday": "日",
-      "title": "買ってから後悔したオーナーは、約6割います。",
-      "status": "booked",
-      "media": "text"
-    },
-    {
       "date": "2026-11-30",
       "weekday": "月",
       "title": "EVの販売1位、サクラじゃなくなりました。",
@@ -285,9 +251,23 @@
       "media": "video"
     },
     {
+      "date": "2026-11-30",
+      "weekday": "月",
+      "title": "任意保険、年いくら払ってますか？",
+      "status": "booked",
+      "media": "text"
+    },
+    {
       "date": "2026-12-01",
       "weekday": "火",
       "title": "普通車の維持費は年間約39万円。軽より年9万円高いです。",
+      "status": "booked",
+      "media": "text"
+    },
+    {
+      "date": "2026-12-01",
+      "weekday": "火",
+      "title": "買ってから気づいた「この装備、要らなかった」ありますか？",
       "status": "booked",
       "media": "text"
     },
@@ -299,6 +279,13 @@
       "media": "video"
     },
     {
+      "date": "2026-12-02",
+      "weekday": "水",
+      "title": "同じ車種に乗り換えた人、いますか？",
+      "status": "booked",
+      "media": "text"
+    },
+    {
       "date": "2026-12-03",
       "weekday": "木",
       "title": "あなたの愛車の最高の1枚、サイトに載せます。",
@@ -306,9 +293,23 @@
       "media": "text"
     },
     {
+      "date": "2026-12-03",
+      "weekday": "木",
+      "title": "親の免許返納、どう向き合いましたか？",
+      "status": "booked",
+      "media": "text"
+    },
+    {
       "date": "2026-12-04",
       "weekday": "金",
       "title": "車検に20万円。払いますか、買い替えますか？",
+      "status": "booked",
+      "media": "text"
+    },
+    {
+      "date": "2026-12-04",
+      "weekday": "金",
+      "title": "国産でもハズレ車両はあります。修理代、いくらかかりましたか？",
       "status": "booked",
       "media": "text"
     },
