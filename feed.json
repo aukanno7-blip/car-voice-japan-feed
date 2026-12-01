@@ -1,13 +1,23 @@
 {
-  "generated_at": "2026-12-01T12:37:35+09:00",
+  "generated_at": "2026-12-01T21:32:51+09:00",
   "source": "Threads @car_voice_japan 公式インサイト取り込み",
-  "followers": 110,
+  "followers": 113,
   "latest": [
+    {
+      "id": "18197854741399650",
+      "title": "買ってから気づいた「この装備、要らなかった」ありますか？",
+      "posted_at": "2026-12-01 20:16",
+      "views": 1984,
+      "replies": 8,
+      "likes": 2,
+      "url": "https://www.threads.net/t/18197854741399650",
+      "lounge": "オーナーの声"
+    },
     {
       "id": "18123246856958688",
       "title": "あなたの車、維持費は年間いくらですか？",
       "posted_at": "2026-12-01 08:01",
-      "views": 243,
+      "views": 267,
       "replies": 0,
       "likes": 0,
       "url": "https://www.threads.net/t/18123246856958688",
@@ -17,8 +27,8 @@
       "id": "18140687482670342",
       "title": "任意保険、年いくら払ってますか？",
       "posted_at": "2026-11-30 20:06",
-      "views": 4835,
-      "replies": 33,
+      "views": 6062,
+      "replies": 42,
       "likes": 6,
       "url": "https://www.threads.net/t/18140687482670342",
       "lounge": "オーナーの声"
@@ -27,7 +37,7 @@
       "id": "18234000370332924",
       "title": "正解は、日産の新型キックスでした。",
       "posted_at": "2026-11-30 20:06",
-      "views": 26,
+      "views": 36,
       "replies": 0,
       "likes": 0,
       "url": "https://www.threads.net/t/18234000370332924",
@@ -37,8 +47,8 @@
       "id": "18102023288414388",
       "title": "EVに買い替えた人、正直どうですか？",
       "posted_at": "2026-11-30 08:01",
-      "views": 21002,
-      "replies": 70,
+      "views": 21411,
+      "replies": 83,
       "likes": 34,
       "url": "https://www.threads.net/t/18102023288414388",
       "lounge": "EV・テスラ"
@@ -47,30 +57,21 @@
       "id": "18126449614931753",
       "title": "この内装、どの車でしょう？",
       "posted_at": "2026-11-29 20:01",
-      "views": 728,
+      "views": 739,
       "replies": 1,
       "likes": 0,
       "url": "https://www.threads.net/t/18126449614931753",
-      "lounge": "オーナーの声"
-    },
-    {
-      "id": "18148958995603725",
-      "title": "車を買って後悔したこと、正直ありますか？",
-      "posted_at": "2026-11-29 11:23",
-      "views": 128,
-      "replies": 3,
-      "likes": 3,
-      "url": "https://www.threads.net/t/18148958995603725",
       "lounge": "オーナーの声"
     }
   ],
   "lounges": [
     {
       "name": "オーナーの声",
-      "post_count": 50,
-      "total_views": 338889,
-      "total_replies": 921,
+      "post_count": 51,
+      "total_views": 342267,
+      "total_replies": 939,
       "posts": [
+        "18197854741399650",
         "18123246856958688",
         "18140687482670342",
         "18234000370332924",
@@ -126,7 +127,7 @@
     {
       "name": "日本車vs輸入車",
       "post_count": 3,
-      "total_views": 47616,
+      "total_views": 47618,
       "total_replies": 761,
       "posts": [
         "18122904551052718",
@@ -137,7 +138,7 @@
     {
       "name": "ジムニー",
       "post_count": 6,
-      "total_views": 38148,
+      "total_views": 38189,
       "total_replies": 319,
       "posts": [
         "18121680520967719",
@@ -151,7 +152,7 @@
     {
       "name": "光岡",
       "post_count": 1,
-      "total_views": 13645,
+      "total_views": 13647,
       "total_replies": 249,
       "posts": [
         "18154579591553281"
@@ -160,7 +161,7 @@
     {
       "name": "スーパーカー・スポーツ",
       "post_count": 5,
-      "total_views": 22426,
+      "total_views": 22434,
       "total_replies": 189,
       "posts": [
         "18119639798122535",
@@ -171,9 +172,23 @@
       ]
     },
     {
+      "name": "EV・テスラ",
+      "post_count": 6,
+      "total_views": 98195,
+      "total_replies": 154,
+      "posts": [
+        "18102023288414388",
+        "18120958892021342",
+        "18132630940835055",
+        "18117469889586201",
+        "18135052366704367",
+        "18284659864292510"
+      ]
+    },
+    {
       "name": "ミニバン・ファミリー",
       "post_count": 6,
-      "total_views": 113118,
+      "total_views": 113135,
       "total_replies": 152,
       "posts": [
         "18649873486051055",
@@ -187,7 +202,7 @@
     {
       "name": "軽自動車",
       "post_count": 9,
-      "total_views": 46279,
+      "total_views": 46288,
       "total_replies": 146,
       "posts": [
         "17895241377615726",
@@ -202,23 +217,9 @@
       ]
     },
     {
-      "name": "EV・テスラ",
-      "post_count": 6,
-      "total_views": 97760,
-      "total_replies": 141,
-      "posts": [
-        "18102023288414388",
-        "18120958892021342",
-        "18132630940835055",
-        "18117469889586201",
-        "18135052366704367",
-        "18284659864292510"
-      ]
-    },
-    {
       "name": "セダン・その他",
       "post_count": 2,
-      "total_views": 26242,
+      "total_views": 26267,
       "total_replies": 83,
       "posts": [
         "17982243338921102",
@@ -247,13 +248,6 @@
     }
   ],
   "queue": [
-    {
-      "date": "2026-12-01",
-      "weekday": "火",
-      "title": "買ってから気づいた「この装備、要らなかった」ありますか？",
-      "status": "booked",
-      "media": "text"
-    },
     {
       "date": "2026-12-02",
       "weekday": "水",
