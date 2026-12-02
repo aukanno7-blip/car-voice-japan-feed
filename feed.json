@@ -1,15 +1,25 @@
 {
-  "generated_at": "2026-12-02T12:30:45+09:00",
+  "generated_at": "2026-12-02T21:32:38+09:00",
   "source": "Threads @car_voice_japan 公式インサイト取り込み",
-  "followers": 113,
+  "followers": 114,
   "latest": [
+    {
+      "id": "18142061467727609",
+      "title": "同じ車種に乗り換えた人、いますか？",
+      "posted_at": "2026-12-02 19:48",
+      "views": 883,
+      "replies": 15,
+      "likes": 2,
+      "url": "https://www.threads.net/t/18142061467727609",
+      "lounge": "オーナーの声"
+    },
     {
       "id": "17955604968051279",
       "title": "クラウン、結局どれが正解？",
       "posted_at": "2026-12-02 08:01",
-      "views": 837,
-      "replies": 10,
-      "likes": 4,
+      "views": 2194,
+      "replies": 21,
+      "likes": 10,
       "url": "https://www.threads.net/t/17955604968051279",
       "lounge": "SUV・クロカン"
     },
@@ -17,9 +27,9 @@
       "id": "18197854741399650",
       "title": "買ってから気づいた「この装備、要らなかった」ありますか？",
       "posted_at": "2026-12-01 20:16",
-      "views": 12467,
-      "replies": 12,
-      "likes": 7,
+      "views": 16411,
+      "replies": 14,
+      "likes": 9,
       "url": "https://www.threads.net/t/18197854741399650",
       "lounge": "オーナーの声"
     },
@@ -27,7 +37,7 @@
       "id": "18123246856958688",
       "title": "あなたの車、維持費は年間いくらですか？",
       "posted_at": "2026-12-01 08:01",
-      "views": 287,
+      "views": 296,
       "replies": 0,
       "likes": 0,
       "url": "https://www.threads.net/t/18123246856958688",
@@ -37,7 +47,7 @@
       "id": "18140687482670342",
       "title": "任意保険、年いくら払ってますか？",
       "posted_at": "2026-11-30 20:06",
-      "views": 6086,
+      "views": 6097,
       "replies": 42,
       "likes": 6,
       "url": "https://www.threads.net/t/18140687482670342",
@@ -47,30 +57,21 @@
       "id": "18234000370332924",
       "title": "正解は、日産の新型キックスでした。",
       "posted_at": "2026-11-30 20:06",
-      "views": 43,
+      "views": 48,
       "replies": 0,
       "likes": 0,
       "url": "https://www.threads.net/t/18234000370332924",
       "lounge": "オーナーの声"
-    },
-    {
-      "id": "18102023288414388",
-      "title": "EVに買い替えた人、正直どうですか？",
-      "posted_at": "2026-11-30 08:01",
-      "views": 21632,
-      "replies": 85,
-      "likes": 35,
-      "url": "https://www.threads.net/t/18102023288414388",
-      "lounge": "EV・テスラ"
     }
   ],
   "lounges": [
     {
       "name": "オーナーの声",
-      "post_count": 51,
-      "total_views": 352959,
-      "total_replies": 942,
+      "post_count": 52,
+      "total_views": 357858,
+      "total_replies": 959,
       "posts": [
+        "18142061467727609",
         "18197854741399650",
         "18123246856958688",
         "18140687482670342",
@@ -127,7 +128,7 @@
     {
       "name": "日本車vs輸入車",
       "post_count": 3,
-      "total_views": 47627,
+      "total_views": 47634,
       "total_replies": 761,
       "posts": [
         "18122904551052718",
@@ -138,7 +139,7 @@
     {
       "name": "ジムニー",
       "post_count": 6,
-      "total_views": 38236,
+      "total_views": 38242,
       "total_replies": 319,
       "posts": [
         "18121680520967719",
@@ -152,7 +153,7 @@
     {
       "name": "光岡",
       "post_count": 1,
-      "total_views": 13648,
+      "total_views": 13649,
       "total_replies": 249,
       "posts": [
         "18154579591553281"
@@ -161,7 +162,7 @@
     {
       "name": "スーパーカー・スポーツ",
       "post_count": 5,
-      "total_views": 22454,
+      "total_views": 22459,
       "total_replies": 188,
       "posts": [
         "18119639798122535",
@@ -174,8 +175,8 @@
     {
       "name": "EV・テスラ",
       "post_count": 6,
-      "total_views": 98434,
-      "total_replies": 156,
+      "total_views": 98457,
+      "total_replies": 157,
       "posts": [
         "18102023288414388",
         "18120958892021342",
@@ -188,7 +189,7 @@
     {
       "name": "ミニバン・ファミリー",
       "post_count": 6,
-      "total_views": 113180,
+      "total_views": 113192,
       "total_replies": 152,
       "posts": [
         "18649873486051055",
@@ -202,7 +203,7 @@
     {
       "name": "軽自動車",
       "post_count": 9,
-      "total_views": 46301,
+      "total_views": 46307,
       "total_replies": 146,
       "posts": [
         "17895241377615726",
@@ -219,7 +220,7 @@
     {
       "name": "セダン・その他",
       "post_count": 2,
-      "total_views": 26319,
+      "total_views": 26336,
       "total_replies": 83,
       "posts": [
         "17982243338921102",
@@ -229,8 +230,8 @@
     {
       "name": "SUV・クロカン",
       "post_count": 3,
-      "total_views": 4290,
-      "total_replies": 18,
+      "total_views": 5648,
+      "total_replies": 29,
       "posts": [
         "17955604968051279",
         "18098518094651580",
@@ -240,7 +241,7 @@
     {
       "name": "車中泊・バン",
       "post_count": 2,
-      "total_views": 189,
+      "total_views": 191,
       "total_replies": 0,
       "posts": [
         "17909641854668354",
@@ -249,13 +250,6 @@
     }
   ],
   "queue": [
-    {
-      "date": "2026-12-02",
-      "weekday": "水",
-      "title": "同じ車種に乗り換えた人、いますか？",
-      "status": "booked",
-      "media": "text"
-    },
     {
       "date": "2026-12-03",
       "weekday": "木",
