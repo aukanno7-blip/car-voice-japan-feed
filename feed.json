@@ -1,15 +1,25 @@
 {
-  "generated_at": "2026-12-05T12:35:29+09:00",
+  "generated_at": "2026-12-05T21:34:38+09:00",
   "source": "Threads @car_voice_japan 公式インサイト取り込み",
-  "followers": 127,
+  "followers": 128,
   "latest": [
+    {
+      "id": "18079687532771663",
+      "title": "ガソリン代、月いくらですか？",
+      "posted_at": "2026-12-05 20:05",
+      "views": 1085,
+      "replies": 10,
+      "likes": 0,
+      "url": "https://www.threads.net/t/18079687532771663",
+      "lounge": "オーナーの声"
+    },
     {
       "id": "18088695983711916",
       "title": "あなたのランエボは、どの世代でしたか？",
       "posted_at": "2026-12-05 08:01",
-      "views": 460,
-      "replies": 16,
-      "likes": 3,
+      "views": 620,
+      "replies": 31,
+      "likes": 5,
       "url": "https://www.threads.net/t/18088695983711916",
       "lounge": "オーナーの声"
     },
@@ -17,7 +27,7 @@
       "id": "18291490543291435",
       "title": "国産でもハズレ車両はあります。修理代、いくらかかりましたか？",
       "posted_at": "2026-12-04 20:33",
-      "views": 1077,
+      "views": 1082,
       "replies": 0,
       "likes": 1,
       "url": "https://www.threads.net/t/18291490543291435",
@@ -27,8 +37,8 @@
       "id": "17870021844680663",
       "title": "車検に20万円。払いますか、買い替えますか？",
       "posted_at": "2026-12-04 08:00",
-      "views": 2755,
-      "replies": 60,
+      "views": 2781,
+      "replies": 69,
       "likes": 13,
       "url": "https://www.threads.net/t/17870021844680663",
       "lounge": "オーナーの声"
@@ -37,7 +47,7 @@
       "id": "18092750513284678",
       "title": "親の免許返納、どう向き合いましたか？",
       "posted_at": "2026-12-03 19:43",
-      "views": 790,
+      "views": 792,
       "replies": 11,
       "likes": 2,
       "url": "https://www.threads.net/t/18092750513284678",
@@ -47,30 +57,21 @@
       "id": "18353595856284211",
       "title": "あなたの愛車の最高の1枚、サイトに載せます。",
       "posted_at": "2026-12-03 08:10",
-      "views": 131,
+      "views": 135,
       "replies": 2,
       "likes": 1,
       "url": "https://www.threads.net/t/18353595856284211",
-      "lounge": "オーナーの声"
-    },
-    {
-      "id": "18142061467727609",
-      "title": "同じ車種に乗り換えた人、いますか？",
-      "posted_at": "2026-12-02 19:48",
-      "views": 1978,
-      "replies": 36,
-      "likes": 6,
-      "url": "https://www.threads.net/t/18142061467727609",
       "lounge": "オーナーの声"
     }
   ],
   "lounges": [
     {
       "name": "オーナーの声",
-      "post_count": 57,
-      "total_views": 364928,
-      "total_replies": 1078,
+      "post_count": 58,
+      "total_views": 366297,
+      "total_replies": 1112,
       "posts": [
+        "18079687532771663",
         "18088695983711916",
         "18291490543291435",
         "17870021844680663",
@@ -133,8 +134,8 @@
     {
       "name": "日本車vs輸入車",
       "post_count": 3,
-      "total_views": 47659,
-      "total_replies": 758,
+      "total_views": 47661,
+      "total_replies": 757,
       "posts": [
         "18122904551052718",
         "18117438347156794",
@@ -144,7 +145,7 @@
     {
       "name": "ジムニー",
       "post_count": 6,
-      "total_views": 38460,
+      "total_views": 38496,
       "total_replies": 317,
       "posts": [
         "18121680520967719",
@@ -158,7 +159,7 @@
     {
       "name": "光岡",
       "post_count": 1,
-      "total_views": 13664,
+      "total_views": 13669,
       "total_replies": 249,
       "posts": [
         "18154579591553281"
@@ -167,7 +168,7 @@
     {
       "name": "スーパーカー・スポーツ",
       "post_count": 5,
-      "total_views": 22516,
+      "total_views": 22523,
       "total_replies": 188,
       "posts": [
         "18119639798122535",
@@ -180,7 +181,7 @@
     {
       "name": "EV・テスラ",
       "post_count": 6,
-      "total_views": 98613,
+      "total_views": 98629,
       "total_replies": 158,
       "posts": [
         "18102023288414388",
@@ -194,7 +195,7 @@
     {
       "name": "ミニバン・ファミリー",
       "post_count": 6,
-      "total_views": 113334,
+      "total_views": 113377,
       "total_replies": 151,
       "posts": [
         "18649873486051055",
@@ -208,7 +209,7 @@
     {
       "name": "軽自動車",
       "post_count": 9,
-      "total_views": 46370,
+      "total_views": 46383,
       "total_replies": 145,
       "posts": [
         "17895241377615726",
@@ -225,7 +226,7 @@
     {
       "name": "セダン・その他",
       "post_count": 2,
-      "total_views": 26467,
+      "total_views": 26489,
       "total_replies": 83,
       "posts": [
         "17982243338921102",
@@ -235,7 +236,7 @@
     {
       "name": "SUV・クロカン",
       "post_count": 3,
-      "total_views": 6883,
+      "total_views": 6886,
       "total_replies": 50,
       "posts": [
         "17955604968051279",
@@ -310,6 +311,13 @@
       "title": "トヨタの歴代ナンバーワン、1台だけ選ぶならどれですか？",
       "status": "booked",
       "media": "video"
+    },
+    {
+      "date": "2026-12-14",
+      "weekday": "月",
+      "title": "VW、結局どれが正解ですか？",
+      "status": "booked",
+      "media": "image"
     }
   ]
 }
