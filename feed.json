@@ -1,15 +1,35 @@
 {
-  "generated_at": "2026-12-06T21:32:57+09:00",
+  "generated_at": "2026-12-07T12:31:59+09:00",
   "source": "Threads @car_voice_japan 公式インサイト取り込み",
-  "followers": 131,
+  "followers": 132,
   "latest": [
+    {
+      "id": "18100811429663333",
+      "title": "BMWとベンツ、結局どっちが正解ですか？",
+      "posted_at": "2026-12-07 08:02",
+      "views": 33,
+      "replies": 1,
+      "likes": 0,
+      "url": "https://www.threads.net/t/18100811429663333",
+      "lounge": "オーナーの声"
+    },
+    {
+      "id": "18142206901638663",
+      "title": "劇場版VIVANT、観てきました。",
+      "posted_at": "2026-12-07 00:06",
+      "views": 1365,
+      "replies": 0,
+      "likes": 6,
+      "url": "https://www.threads.net/t/18142206901638663",
+      "lounge": "オーナーの声"
+    },
     {
       "id": "18649469944004355",
       "title": "ナビは純正派、サードパーティ派？",
       "posted_at": "2026-12-06 20:06",
-      "views": 269,
-      "replies": 5,
-      "likes": 1,
+      "views": 374,
+      "replies": 12,
+      "likes": 2,
       "url": "https://www.threads.net/t/18649469944004355",
       "lounge": "オーナーの声"
     },
@@ -17,7 +37,7 @@
       "id": "18142096996725879",
       "title": "ミニバンに1,090万円。それでも選ぶ理由、正直どうですか？",
       "posted_at": "2026-12-06 08:11",
-      "views": 431,
+      "views": 444,
       "replies": 0,
       "likes": 3,
       "url": "https://www.threads.net/t/18142096996725879",
@@ -27,7 +47,7 @@
       "id": "18079687532771663",
       "title": "ガソリン代、月いくらですか？",
       "posted_at": "2026-12-05 20:05",
-      "views": 4467,
+      "views": 4475,
       "replies": 21,
       "likes": 4,
       "url": "https://www.threads.net/t/18079687532771663",
@@ -37,40 +57,22 @@
       "id": "18088695983711916",
       "title": "あなたのランエボは、どの世代でしたか？",
       "posted_at": "2026-12-05 08:01",
-      "views": 673,
-      "replies": 38,
+      "views": 677,
+      "replies": 39,
       "likes": 6,
       "url": "https://www.threads.net/t/18088695983711916",
-      "lounge": "オーナーの声"
-    },
-    {
-      "id": "18291490543291435",
-      "title": "国産でもハズレ車両はあります。修理代、いくらかかりましたか？",
-      "posted_at": "2026-12-04 20:33",
-      "views": 1085,
-      "replies": 0,
-      "likes": 1,
-      "url": "https://www.threads.net/t/18291490543291435",
-      "lounge": "オーナーの声"
-    },
-    {
-      "id": "17870021844680663",
-      "title": "車検に20万円。払いますか、買い替えますか？",
-      "posted_at": "2026-12-04 08:00",
-      "views": 2789,
-      "replies": 69,
-      "likes": 13,
-      "url": "https://www.threads.net/t/17870021844680663",
       "lounge": "オーナーの声"
     }
   ],
   "lounges": [
     {
       "name": "オーナーの声",
-      "post_count": 59,
-      "total_views": 370052,
-      "total_replies": 1135,
+      "post_count": 61,
+      "total_views": 371625,
+      "total_replies": 1144,
       "posts": [
+        "18100811429663333",
+        "18142206901638663",
         "18649469944004355",
         "18079687532771663",
         "18088695983711916",
@@ -135,7 +137,7 @@
     {
       "name": "日本車vs輸入車",
       "post_count": 3,
-      "total_views": 47664,
+      "total_views": 47669,
       "total_replies": 757,
       "posts": [
         "18122904551052718",
@@ -146,7 +148,7 @@
     {
       "name": "ジムニー",
       "post_count": 6,
-      "total_views": 38508,
+      "total_views": 38527,
       "total_replies": 317,
       "posts": [
         "18121680520967719",
@@ -160,7 +162,7 @@
     {
       "name": "光岡",
       "post_count": 1,
-      "total_views": 13670,
+      "total_views": 13671,
       "total_replies": 249,
       "posts": [
         "18154579591553281"
@@ -169,8 +171,8 @@
     {
       "name": "スーパーカー・スポーツ",
       "post_count": 5,
-      "total_views": 22523,
-      "total_replies": 188,
+      "total_views": 22528,
+      "total_replies": 187,
       "posts": [
         "18119639798122535",
         "18095543639693449",
@@ -182,7 +184,7 @@
     {
       "name": "EV・テスラ",
       "post_count": 6,
-      "total_views": 98651,
+      "total_views": 98668,
       "total_replies": 158,
       "posts": [
         "18102023288414388",
@@ -196,7 +198,7 @@
     {
       "name": "ミニバン・ファミリー",
       "post_count": 7,
-      "total_views": 113814,
+      "total_views": 113835,
       "total_replies": 151,
       "posts": [
         "18142096996725879",
@@ -211,7 +213,7 @@
     {
       "name": "軽自動車",
       "post_count": 9,
-      "total_views": 46384,
+      "total_views": 46385,
       "total_replies": 145,
       "posts": [
         "17895241377615726",
@@ -228,7 +230,7 @@
     {
       "name": "セダン・その他",
       "post_count": 2,
-      "total_views": 26492,
+      "total_views": 26506,
       "total_replies": 83,
       "posts": [
         "17982243338921102",
@@ -258,20 +260,6 @@
     }
   ],
   "queue": [
-    {
-      "date": "2026-12-07",
-      "weekday": "月",
-      "title": "BMWとベンツ、結局どっちが正解ですか？",
-      "status": "booked",
-      "media": "video"
-    },
-    {
-      "date": "2026-12-08",
-      "weekday": "火",
-      "title": "日産の歴代ナンバーワン、1台だけ選ぶならどれですか？",
-      "status": "booked",
-      "media": "video"
-    },
     {
       "date": "2026-12-09",
       "weekday": "水",
