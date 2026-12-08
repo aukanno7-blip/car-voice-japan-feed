@@ -1,15 +1,45 @@
 {
-  "generated_at": "2026-12-08T12:32:21+09:00",
+  "generated_at": "2026-12-08T21:32:51+09:00",
   "source": "Threads @car_voice_japan 公式インサイト取り込み",
-  "followers": 139,
+  "followers": 142,
   "latest": [
+    {
+      "id": "18119520400831776",
+      "title": "愛車に名前、付けてますか？",
+      "posted_at": "2026-12-08 19:58",
+      "views": 107,
+      "replies": 0,
+      "likes": 1,
+      "url": "https://www.threads.net/t/18119520400831776",
+      "lounge": "オーナーの声"
+    },
+    {
+      "id": "18359728948271138",
+      "title": "洗車好きオーナーの推しが多かった「年末の時短＆ツヤ爆上がり神アイテム4選」と、冬洗車で失敗しない手順を公式サイトにまとめました👇",
+      "posted_at": "2026-12-08 19:25",
+      "views": 2,
+      "replies": 0,
+      "likes": 0,
+      "url": "https://www.threads.net/t/18359728948271138",
+      "lounge": "オーナーの声"
+    },
+    {
+      "id": "17967432771227263",
+      "title": "年末の大洗車、みんな「これだけは絶対外せない！」っていう神アイテムある？🧼🚗",
+      "posted_at": "2026-12-08 16:48",
+      "views": 96,
+      "replies": 1,
+      "likes": 0,
+      "url": "https://www.threads.net/t/17967432771227263",
+      "lounge": "オーナーの声"
+    },
     {
       "id": "18080958167735535",
       "title": "あなたの好みは、軽ジムニー、シエラ、ノマドのどれですか？",
       "posted_at": "2026-12-08 08:00",
-      "views": 2047,
-      "replies": 25,
-      "likes": 12,
+      "views": 5361,
+      "replies": 52,
+      "likes": 24,
       "url": "https://www.threads.net/t/18080958167735535",
       "lounge": "ジムニー"
     },
@@ -17,9 +47,9 @@
       "id": "18125901691941291",
       "title": "駐車場代、月いくらですか？",
       "posted_at": "2026-12-07 21:17",
-      "views": 1232,
-      "replies": 15,
-      "likes": 1,
+      "views": 1586,
+      "replies": 23,
+      "likes": 4,
       "url": "https://www.threads.net/t/18125901691941291",
       "lounge": "オーナーの声"
     },
@@ -27,50 +57,23 @@
       "id": "18160400377524390",
       "title": "日産の歴代ナンバーワン、1台だけ選ぶならどれですか？",
       "posted_at": "2026-12-07 12:41",
-      "views": 989,
+      "views": 1086,
       "replies": 67,
-      "likes": 29,
+      "likes": 32,
       "url": "https://www.threads.net/t/18160400377524390",
-      "lounge": "オーナーの声"
-    },
-    {
-      "id": "18100811429663333",
-      "title": "BMWとベンツ、結局どっちが正解ですか？",
-      "posted_at": "2026-12-07 08:02",
-      "views": 64,
-      "replies": 1,
-      "likes": 0,
-      "url": "https://www.threads.net/t/18100811429663333",
-      "lounge": "オーナーの声"
-    },
-    {
-      "id": "18142206901638663",
-      "title": "劇場版VIVANT、観てきました。",
-      "posted_at": "2026-12-07 00:06",
-      "views": 1381,
-      "replies": 0,
-      "likes": 6,
-      "url": "https://www.threads.net/t/18142206901638663",
-      "lounge": "オーナーの声"
-    },
-    {
-      "id": "18649469944004355",
-      "title": "ナビは純正派、サードパーティ派？",
-      "posted_at": "2026-12-06 20:06",
-      "views": 441,
-      "replies": 22,
-      "likes": 2,
-      "url": "https://www.threads.net/t/18649469944004355",
       "lounge": "オーナーの声"
     }
   ],
   "lounges": [
     {
       "name": "オーナーの声",
-      "post_count": 63,
-      "total_views": 374304,
-      "total_replies": 1237,
+      "post_count": 66,
+      "total_views": 374990,
+      "total_replies": 1246,
       "posts": [
+        "18119520400831776",
+        "18359728948271138",
+        "17967432771227263",
         "18125901691941291",
         "18160400377524390",
         "18100811429663333",
@@ -150,8 +153,8 @@
     {
       "name": "ジムニー",
       "post_count": 7,
-      "total_views": 40653,
-      "total_replies": 342,
+      "total_views": 43971,
+      "total_replies": 369,
       "posts": [
         "18080958167735535",
         "18121680520967719",
@@ -174,7 +177,7 @@
     {
       "name": "スーパーカー・スポーツ",
       "post_count": 5,
-      "total_views": 22545,
+      "total_views": 22546,
       "total_replies": 187,
       "posts": [
         "18119639798122535",
@@ -187,7 +190,7 @@
     {
       "name": "EV・テスラ",
       "post_count": 6,
-      "total_views": 98738,
+      "total_views": 98744,
       "total_replies": 158,
       "posts": [
         "18102023288414388",
@@ -201,7 +204,7 @@
     {
       "name": "ミニバン・ファミリー",
       "post_count": 7,
-      "total_views": 113886,
+      "total_views": 113889,
       "total_replies": 150,
       "posts": [
         "18142096996725879",
