@@ -1,15 +1,25 @@
 {
-  "generated_at": "2026-12-08T21:32:51+09:00",
+  "generated_at": "2026-12-09T12:34:02+09:00",
   "source": "Threads @car_voice_japan 公式インサイト取り込み",
   "followers": 142,
   "latest": [
     {
+      "id": "18445917988198335",
+      "title": "キックスとヴェゼル、買うならどっちですか？",
+      "posted_at": "2026-12-09 08:01",
+      "views": 123,
+      "replies": 3,
+      "likes": 0,
+      "url": "https://www.threads.net/t/18445917988198335",
+      "lounge": "オーナーの声"
+    },
+    {
       "id": "18119520400831776",
       "title": "愛車に名前、付けてますか？",
       "posted_at": "2026-12-08 19:58",
-      "views": 107,
-      "replies": 0,
-      "likes": 1,
+      "views": 161,
+      "replies": 4,
+      "likes": 2,
       "url": "https://www.threads.net/t/18119520400831776",
       "lounge": "オーナーの声"
     },
@@ -17,7 +27,7 @@
       "id": "18359728948271138",
       "title": "洗車好きオーナーの推しが多かった「年末の時短＆ツヤ爆上がり神アイテム4選」と、冬洗車で失敗しない手順を公式サイトにまとめました👇",
       "posted_at": "2026-12-08 19:25",
-      "views": 2,
+      "views": 11,
       "replies": 0,
       "likes": 0,
       "url": "https://www.threads.net/t/18359728948271138",
@@ -27,7 +37,7 @@
       "id": "17967432771227263",
       "title": "年末の大洗車、みんな「これだけは絶対外せない！」っていう神アイテムある？🧼🚗",
       "posted_at": "2026-12-08 16:48",
-      "views": 96,
+      "views": 111,
       "replies": 1,
       "likes": 0,
       "url": "https://www.threads.net/t/17967432771227263",
@@ -37,9 +47,9 @@
       "id": "18080958167735535",
       "title": "あなたの好みは、軽ジムニー、シエラ、ノマドのどれですか？",
       "posted_at": "2026-12-08 08:00",
-      "views": 5361,
-      "replies": 52,
-      "likes": 24,
+      "views": 8720,
+      "replies": 70,
+      "likes": 34,
       "url": "https://www.threads.net/t/18080958167735535",
       "lounge": "ジムニー"
     },
@@ -47,30 +57,21 @@
       "id": "18125901691941291",
       "title": "駐車場代、月いくらですか？",
       "posted_at": "2026-12-07 21:17",
-      "views": 1586,
-      "replies": 23,
+      "views": 1626,
+      "replies": 24,
       "likes": 4,
       "url": "https://www.threads.net/t/18125901691941291",
-      "lounge": "オーナーの声"
-    },
-    {
-      "id": "18160400377524390",
-      "title": "日産の歴代ナンバーワン、1台だけ選ぶならどれですか？",
-      "posted_at": "2026-12-07 12:41",
-      "views": 1086,
-      "replies": 67,
-      "likes": 32,
-      "url": "https://www.threads.net/t/18160400377524390",
       "lounge": "オーナーの声"
     }
   ],
   "lounges": [
     {
       "name": "オーナーの声",
-      "post_count": 66,
-      "total_views": 374990,
-      "total_replies": 1246,
+      "post_count": 67,
+      "total_views": 375281,
+      "total_replies": 1254,
       "posts": [
+        "18445917988198335",
         "18119520400831776",
         "18359728948271138",
         "17967432771227263",
@@ -153,8 +154,8 @@
     {
       "name": "ジムニー",
       "post_count": 7,
-      "total_views": 43971,
-      "total_replies": 369,
+      "total_views": 47330,
+      "total_replies": 387,
       "posts": [
         "18080958167735535",
         "18121680520967719",
@@ -177,7 +178,7 @@
     {
       "name": "スーパーカー・スポーツ",
       "post_count": 5,
-      "total_views": 22546,
+      "total_views": 22549,
       "total_replies": 187,
       "posts": [
         "18119639798122535",
@@ -190,7 +191,7 @@
     {
       "name": "EV・テスラ",
       "post_count": 6,
-      "total_views": 98744,
+      "total_views": 98745,
       "total_replies": 158,
       "posts": [
         "18102023288414388",
@@ -204,7 +205,7 @@
     {
       "name": "ミニバン・ファミリー",
       "post_count": 7,
-      "total_views": 113889,
+      "total_views": 113893,
       "total_replies": 150,
       "posts": [
         "18142096996725879",
@@ -219,7 +220,7 @@
     {
       "name": "軽自動車",
       "post_count": 9,
-      "total_views": 46403,
+      "total_views": 46404,
       "total_replies": 145,
       "posts": [
         "17895241377615726",
@@ -236,7 +237,7 @@
     {
       "name": "セダン・その他",
       "post_count": 2,
-      "total_views": 26551,
+      "total_views": 26552,
       "total_replies": 83,
       "posts": [
         "17982243338921102",
@@ -246,7 +247,7 @@
     {
       "name": "SUV・クロカン",
       "post_count": 3,
-      "total_views": 6894,
+      "total_views": 6900,
       "total_replies": 50,
       "posts": [
         "17955604968051279",
@@ -266,13 +267,6 @@
     }
   ],
   "queue": [
-    {
-      "date": "2026-12-09",
-      "weekday": "水",
-      "title": "キックスとヴェゼル、買うならどっちですか？",
-      "status": "booked",
-      "media": "image"
-    },
     {
       "date": "2026-12-10",
       "weekday": "木",
@@ -305,6 +299,13 @@
       "date": "2026-12-14",
       "weekday": "月",
       "title": "VW、結局どれが正解ですか？",
+      "status": "booked",
+      "media": "image"
+    },
+    {
+      "date": "2026-12-15",
+      "weekday": "火",
+      "title": "マツダの歴代ナンバーワン、1台だけ選ぶならどれですか？",
       "status": "booked",
       "media": "image"
     }
