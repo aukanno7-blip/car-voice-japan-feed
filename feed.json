@@ -1,13 +1,23 @@
 {
-  "generated_at": "2026-12-10T12:31:46.607792+09:00",
+  "generated_at": "2026-12-10T21:32:16.048984+09:00",
   "source": "Threads @car_voice_japan 公式インサイト取り込み",
   "followers": 146,
   "latest": [
     {
+      "id": "18125845651978504",
+      "title": "給油は満タン派？継ぎ足し派？",
+      "posted_at": "2026-12-10 19:56",
+      "views": 97,
+      "replies": 1,
+      "likes": 1,
+      "url": "https://www.threads.net/t/18125845651978504",
+      "lounge": "オーナーの声"
+    },
+    {
       "id": "18117667187165521",
       "title": "スタッドレス、もう履き替えましたか？",
       "posted_at": "2026-12-10 08:00",
-      "views": 155,
+      "views": 162,
       "replies": 2,
       "likes": 1,
       "url": "https://www.threads.net/t/18117667187165521",
@@ -17,8 +27,8 @@
       "id": "18101501567404932",
       "title": "洗車、月何回しますか？",
       "posted_at": "2026-12-09 20:07",
-      "views": 6692,
-      "replies": 35,
+      "views": 6801,
+      "replies": 38,
       "likes": 9,
       "url": "https://www.threads.net/t/18101501567404932",
       "lounge": "オーナーの声"
@@ -27,8 +37,8 @@
       "id": "18121183570825598",
       "title": "新型スカイライン、期待してますか？",
       "posted_at": "2026-12-09 12:55",
-      "views": 1636,
-      "replies": 31,
+      "views": 1642,
+      "replies": 32,
       "likes": 29,
       "url": "https://www.threads.net/t/18121183570825598",
       "lounge": "オーナーの声"
@@ -37,7 +47,7 @@
       "id": "18437703946151503",
       "title": "はじめまして！「クルマの本音｜実オーナーのリアルな声」です🚙",
       "posted_at": "2026-12-09 12:53",
-      "views": 63,
+      "views": 64,
       "replies": 1,
       "likes": 1,
       "url": "https://www.threads.net/t/18437703946151503",
@@ -47,30 +57,21 @@
       "id": "18065285204536294",
       "title": "▼ 公式サイト「クルマの本音。」人気ページ一覧",
       "posted_at": "2026-12-09 12:53",
-      "views": 17,
+      "views": 18,
       "replies": 0,
       "likes": 0,
       "url": "https://www.threads.net/t/18065285204536294",
-      "lounge": "オーナーの声"
-    },
-    {
-      "id": "18442335589176403",
-      "title": "純正ナビ派・社外ナビ派どちらも納得の理由ばかりですね！",
-      "posted_at": "2026-12-09 12:48",
-      "views": 1,
-      "replies": 0,
-      "likes": 0,
-      "url": "https://www.threads.net/t/18442335589176403",
       "lounge": "オーナーの声"
     }
   ],
   "lounges": [
     {
       "name": "オーナーの声",
-      "post_count": 72,
-      "total_views": 382697,
-      "total_replies": 1342,
+      "post_count": 73,
+      "total_views": 382930,
+      "total_replies": 1355,
       "posts": [
+        "18125845651978504",
         "18117667187165521",
         "18101501567404932",
         "18121183570825598",
@@ -159,7 +160,7 @@
     {
       "name": "ジムニー",
       "post_count": 7,
-      "total_views": 47726,
+      "total_views": 47732,
       "total_replies": 393,
       "posts": [
         "18080958167735535",
@@ -183,7 +184,7 @@
     {
       "name": "スーパーカー・スポーツ",
       "post_count": 5,
-      "total_views": 22549,
+      "total_views": 22550,
       "total_replies": 187,
       "posts": [
         "18119639798122535",
@@ -210,7 +211,7 @@
     {
       "name": "ミニバン・ファミリー",
       "post_count": 7,
-      "total_views": 113899,
+      "total_views": 113901,
       "total_replies": 150,
       "posts": [
         "18142096996725879",
@@ -225,7 +226,7 @@
     {
       "name": "軽自動車",
       "post_count": 10,
-      "total_views": 46433,
+      "total_views": 46435,
       "total_replies": 145,
       "posts": [
         "17938539540142041",
@@ -243,7 +244,7 @@
     {
       "name": "セダン・その他",
       "post_count": 2,
-      "total_views": 26554,
+      "total_views": 26555,
       "total_replies": 83,
       "posts": [
         "17982243338921102",
@@ -276,9 +277,9 @@
     {
       "date": "2026-12-11",
       "weekday": "金",
-      "title": "今の愛車、走行距離は何キロですか？",
+      "title": "メルセデスの歴代ナンバーワン、1台だけ選ぶならどれですか？",
       "status": "booked",
-      "media": "text"
+      "media": "image"
     },
     {
       "date": "2026-12-12",
