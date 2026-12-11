@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T12:30:38.726838+09:00",
+  "generated_at": "2026-12-11T21:31:52.416051+09:00",
   "source": "Threads @car_voice_japan 公式インサイト取り込み",
   "followers": 146,
   "latest": [
@@ -7,7 +7,7 @@
       "id": "18119538008031670",
       "title": "メルセデスの歴代ナンバーワン、1台だけ選ぶならどれですか？",
       "posted_at": "2026-12-11 08:02",
-      "views": 19,
+      "views": 31,
       "replies": 0,
       "likes": 0,
       "url": "https://www.threads.net/t/18119538008031670",
@@ -17,7 +17,7 @@
       "id": "18125845651978504",
       "title": "給油は満タン派？継ぎ足し派？",
       "posted_at": "2026-12-10 19:56",
-      "views": 122,
+      "views": 130,
       "replies": 4,
       "likes": 1,
       "url": "https://www.threads.net/t/18125845651978504",
@@ -27,7 +27,7 @@
       "id": "18117667187165521",
       "title": "スタッドレス、もう履き替えましたか？",
       "posted_at": "2026-12-10 08:00",
-      "views": 166,
+      "views": 169,
       "replies": 2,
       "likes": 1,
       "url": "https://www.threads.net/t/18117667187165521",
@@ -37,8 +37,8 @@
       "id": "18101501567404932",
       "title": "洗車、月何回しますか？",
       "posted_at": "2026-12-09 20:07",
-      "views": 6807,
-      "replies": 38,
+      "views": 6821,
+      "replies": 42,
       "likes": 9,
       "url": "https://www.threads.net/t/18101501567404932",
       "lounge": "オーナーの声"
@@ -47,8 +47,8 @@
       "id": "18121183570825598",
       "title": "新型スカイライン、期待してますか？",
       "posted_at": "2026-12-09 12:55",
-      "views": 1647,
-      "replies": 32,
+      "views": 1655,
+      "replies": 37,
       "likes": 29,
       "url": "https://www.threads.net/t/18121183570825598",
       "lounge": "オーナーの声"
@@ -57,7 +57,7 @@
       "id": "18437703946151503",
       "title": "はじめまして！「クルマの本音｜実オーナーのリアルな声」です🚙",
       "posted_at": "2026-12-09 12:53",
-      "views": 65,
+      "views": 72,
       "replies": 1,
       "likes": 1,
       "url": "https://www.threads.net/t/18437703946151503",
@@ -68,8 +68,8 @@
     {
       "name": "オーナーの声",
       "post_count": 74,
-      "total_views": 383002,
-      "total_replies": 1358,
+      "total_views": 383229,
+      "total_replies": 1372,
       "posts": [
         "18119538008031670",
         "18125845651978504",
@@ -150,7 +150,7 @@
     {
       "name": "日本車vs輸入車",
       "post_count": 3,
-      "total_views": 47682,
+      "total_views": 47690,
       "total_replies": 757,
       "posts": [
         "18122904551052718",
@@ -161,8 +161,8 @@
     {
       "name": "ジムニー",
       "post_count": 7,
-      "total_views": 47737,
-      "total_replies": 393,
+      "total_views": 47759,
+      "total_replies": 395,
       "posts": [
         "18080958167735535",
         "18121680520967719",
@@ -176,7 +176,7 @@
     {
       "name": "光岡",
       "post_count": 1,
-      "total_views": 13679,
+      "total_views": 13682,
       "total_replies": 249,
       "posts": [
         "18154579591553281"
@@ -185,7 +185,7 @@
     {
       "name": "スーパーカー・スポーツ",
       "post_count": 5,
-      "total_views": 22550,
+      "total_views": 22563,
       "total_replies": 187,
       "posts": [
         "18119639798122535",
@@ -198,8 +198,8 @@
     {
       "name": "EV・テスラ",
       "post_count": 6,
-      "total_views": 98750,
-      "total_replies": 158,
+      "total_views": 98767,
+      "total_replies": 157,
       "posts": [
         "18102023288414388",
         "18120958892021342",
@@ -212,7 +212,7 @@
     {
       "name": "ミニバン・ファミリー",
       "post_count": 7,
-      "total_views": 113901,
+      "total_views": 113917,
       "total_replies": 150,
       "posts": [
         "18142096996725879",
@@ -227,7 +227,7 @@
     {
       "name": "軽自動車",
       "post_count": 10,
-      "total_views": 46435,
+      "total_views": 46459,
       "total_replies": 145,
       "posts": [
         "17938539540142041",
@@ -245,7 +245,7 @@
     {
       "name": "セダン・その他",
       "post_count": 2,
-      "total_views": 26555,
+      "total_views": 26559,
       "total_replies": 83,
       "posts": [
         "17982243338921102",
@@ -255,7 +255,7 @@
     {
       "name": "SUV・クロカン",
       "post_count": 3,
-      "total_views": 6901,
+      "total_views": 6908,
       "total_replies": 50,
       "posts": [
         "17955604968051279",
@@ -266,7 +266,7 @@
     {
       "name": "車中泊・バン",
       "post_count": 2,
-      "total_views": 192,
+      "total_views": 196,
       "total_replies": 0,
       "posts": [
         "17909641854668354",
