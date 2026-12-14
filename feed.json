@@ -1,13 +1,23 @@
 {
-  "generated_at": "2026-12-14T12:32:12.961389+09:00",
+  "generated_at": "2026-12-14T21:31:31.393527+09:00",
   "source": "Threads @car_voice_japan 公式インサイト取り込み",
   "followers": 148,
   "latest": [
     {
+      "id": "18208886698379154",
+      "title": "新型スカイライン、MT設定ありで来ました。",
+      "posted_at": "2026-12-14 18:50",
+      "views": 343,
+      "replies": 6,
+      "likes": 5,
+      "url": "https://www.threads.net/t/18208886698379154",
+      "lounge": "オーナーの声"
+    },
+    {
       "id": "18119538008031670",
       "title": "メルセデスの歴代ナンバーワン、1台だけ選ぶならどれですか？",
       "posted_at": "2026-12-11 08:02",
-      "views": 52,
+      "views": 53,
       "replies": 0,
       "likes": 1,
       "url": "https://www.threads.net/t/18119538008031670",
@@ -17,8 +27,8 @@
       "id": "18125845651978504",
       "title": "給油は満タン派？継ぎ足し派？",
       "posted_at": "2026-12-10 19:56",
-      "views": 136,
-      "replies": 7,
+      "views": 138,
+      "replies": 8,
       "likes": 1,
       "url": "https://www.threads.net/t/18125845651978504",
       "lounge": "オーナーの声"
@@ -27,7 +37,7 @@
       "id": "18117667187165521",
       "title": "スタッドレス、もう履き替えましたか？",
       "posted_at": "2026-12-10 08:00",
-      "views": 181,
+      "views": 182,
       "replies": 2,
       "likes": 1,
       "url": "https://www.threads.net/t/18117667187165521",
@@ -37,8 +47,8 @@
       "id": "18101501567404932",
       "title": "洗車、月何回しますか？",
       "posted_at": "2026-12-09 20:07",
-      "views": 6863,
-      "replies": 52,
+      "views": 6869,
+      "replies": 55,
       "likes": 9,
       "url": "https://www.threads.net/t/18101501567404932",
       "lounge": "オーナーの声"
@@ -47,30 +57,21 @@
       "id": "18121183570825598",
       "title": "新型スカイライン、期待してますか？",
       "posted_at": "2026-12-09 12:55",
-      "views": 1718,
-      "replies": 47,
+      "views": 1820,
+      "replies": 48,
       "likes": 30,
       "url": "https://www.threads.net/t/18121183570825598",
-      "lounge": "オーナーの声"
-    },
-    {
-      "id": "18437703946151503",
-      "title": "はじめまして！「クルマの本音｜実オーナーのリアルな声」です🚙",
-      "posted_at": "2026-12-09 12:53",
-      "views": 78,
-      "replies": 1,
-      "likes": 1,
-      "url": "https://www.threads.net/t/18437703946151503",
       "lounge": "オーナーの声"
     }
   ],
   "lounges": [
     {
       "name": "オーナーの声",
-      "post_count": 74,
-      "total_views": 384188,
-      "total_replies": 1397,
+      "post_count": 75,
+      "total_views": 384789,
+      "total_replies": 1408,
       "posts": [
+        "18208886698379154",
         "18119538008031670",
         "18125845651978504",
         "18117667187165521",
@@ -150,7 +151,7 @@
     {
       "name": "日本車vs輸入車",
       "post_count": 3,
-      "total_views": 47738,
+      "total_views": 47742,
       "total_replies": 756,
       "posts": [
         "18122904551052718",
@@ -161,7 +162,7 @@
     {
       "name": "ジムニー",
       "post_count": 7,
-      "total_views": 47977,
+      "total_views": 47999,
       "total_replies": 395,
       "posts": [
         "18080958167735535",
@@ -176,7 +177,7 @@
     {
       "name": "光岡",
       "post_count": 1,
-      "total_views": 13692,
+      "total_views": 13693,
       "total_replies": 249,
       "posts": [
         "18154579591553281"
@@ -185,7 +186,7 @@
     {
       "name": "スーパーカー・スポーツ",
       "post_count": 5,
-      "total_views": 22598,
+      "total_views": 22605,
       "total_replies": 187,
       "posts": [
         "18119639798122535",
@@ -198,7 +199,7 @@
     {
       "name": "EV・テスラ",
       "post_count": 6,
-      "total_views": 98922,
+      "total_views": 98935,
       "total_replies": 158,
       "posts": [
         "18102023288414388",
@@ -212,7 +213,7 @@
     {
       "name": "ミニバン・ファミリー",
       "post_count": 7,
-      "total_views": 114057,
+      "total_views": 114080,
       "total_replies": 150,
       "posts": [
         "18142096996725879",
@@ -227,7 +228,7 @@
     {
       "name": "軽自動車",
       "post_count": 10,
-      "total_views": 46492,
+      "total_views": 46499,
       "total_replies": 145,
       "posts": [
         "17938539540142041",
@@ -245,7 +246,7 @@
     {
       "name": "セダン・その他",
       "post_count": 2,
-      "total_views": 26675,
+      "total_views": 26692,
       "total_replies": 79,
       "posts": [
         "17982243338921102",
