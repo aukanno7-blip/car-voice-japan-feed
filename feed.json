@@ -1,15 +1,35 @@
 {
-  "generated_at": "2026-12-15T21:31:53.943826+09:00",
+  "generated_at": "2026-12-16T12:33:15.515808+09:00",
   "source": "Threads @car_voice_japan 公式インサイト取り込み",
   "followers": 148,
   "latest": [
     {
+      "id": "18144512311545879",
+      "title": "はじめまして、「クルマの本音」です🚙",
+      "posted_at": "2026-12-16 08:32",
+      "views": 25,
+      "replies": 0,
+      "likes": 0,
+      "url": "https://www.threads.net/t/18144512311545879",
+      "lounge": "オーナーの声"
+    },
+    {
+      "id": "18007518977806567",
+      "title": "トヨタの歴代ナンバーワン、1台だけ選ぶならどれですか？",
+      "posted_at": "2026-12-16 08:01",
+      "views": 600,
+      "replies": 9,
+      "likes": 1,
+      "url": "https://www.threads.net/t/18007518977806567",
+      "lounge": "オーナーの声"
+    },
+    {
       "id": "17960314242305151",
       "title": "BYDラッコ、出荷停止中って知ってましたか？",
       "posted_at": "2026-12-15 09:01",
-      "views": 7878,
-      "replies": 70,
-      "likes": 194,
+      "views": 12307,
+      "replies": 94,
+      "likes": 377,
       "url": "https://www.threads.net/t/17960314242305151",
       "lounge": "オーナーの声"
     },
@@ -17,7 +37,7 @@
       "id": "18208886698379154",
       "title": "新型スカイライン、MT設定ありで来ました。",
       "posted_at": "2026-12-14 18:50",
-      "views": 1696,
+      "views": 1709,
       "replies": 11,
       "likes": 11,
       "url": "https://www.threads.net/t/18208886698379154",
@@ -27,7 +47,7 @@
       "id": "18119538008031670",
       "title": "メルセデスの歴代ナンバーワン、1台だけ選ぶならどれですか？",
       "posted_at": "2026-12-11 08:02",
-      "views": 65,
+      "views": 69,
       "replies": 0,
       "likes": 1,
       "url": "https://www.threads.net/t/18119538008031670",
@@ -37,40 +57,22 @@
       "id": "18125845651978504",
       "title": "給油は満タン派？継ぎ足し派？",
       "posted_at": "2026-12-10 19:56",
-      "views": 150,
+      "views": 153,
       "replies": 8,
       "likes": 1,
       "url": "https://www.threads.net/t/18125845651978504",
-      "lounge": "オーナーの声"
-    },
-    {
-      "id": "18117667187165521",
-      "title": "スタッドレス、もう履き替えましたか？",
-      "posted_at": "2026-12-10 08:00",
-      "views": 189,
-      "replies": 2,
-      "likes": 1,
-      "url": "https://www.threads.net/t/18117667187165521",
-      "lounge": "オーナーの声"
-    },
-    {
-      "id": "18101501567404932",
-      "title": "洗車、月何回しますか？",
-      "posted_at": "2026-12-09 20:07",
-      "views": 6887,
-      "replies": 55,
-      "likes": 9,
-      "url": "https://www.threads.net/t/18101501567404932",
       "lounge": "オーナーの声"
     }
   ],
   "lounges": [
     {
       "name": "オーナーの声",
-      "post_count": 76,
-      "total_views": 394593,
-      "total_replies": 1483,
+      "post_count": 78,
+      "total_views": 399895,
+      "total_replies": 1516,
       "posts": [
+        "18144512311545879",
+        "18007518977806567",
         "17960314242305151",
         "18208886698379154",
         "18119538008031670",
@@ -152,7 +154,7 @@
     {
       "name": "日本車vs輸入車",
       "post_count": 3,
-      "total_views": 47760,
+      "total_views": 47769,
       "total_replies": 756,
       "posts": [
         "18122904551052718",
@@ -163,7 +165,7 @@
     {
       "name": "ジムニー",
       "post_count": 7,
-      "total_views": 48082,
+      "total_views": 48132,
       "total_replies": 395,
       "posts": [
         "18080958167735535",
@@ -178,7 +180,7 @@
     {
       "name": "光岡",
       "post_count": 1,
-      "total_views": 13702,
+      "total_views": 13708,
       "total_replies": 249,
       "posts": [
         "18154579591553281"
@@ -187,7 +189,7 @@
     {
       "name": "スーパーカー・スポーツ",
       "post_count": 5,
-      "total_views": 22626,
+      "total_views": 22633,
       "total_replies": 187,
       "posts": [
         "18119639798122535",
@@ -200,7 +202,7 @@
     {
       "name": "EV・テスラ",
       "post_count": 6,
-      "total_views": 98986,
+      "total_views": 99026,
       "total_replies": 158,
       "posts": [
         "18102023288414388",
@@ -214,7 +216,7 @@
     {
       "name": "ミニバン・ファミリー",
       "post_count": 7,
-      "total_views": 114152,
+      "total_views": 114176,
       "total_replies": 150,
       "posts": [
         "18142096996725879",
@@ -229,7 +231,7 @@
     {
       "name": "軽自動車",
       "post_count": 10,
-      "total_views": 46511,
+      "total_views": 46518,
       "total_replies": 145,
       "posts": [
         "17938539540142041",
@@ -247,7 +249,7 @@
     {
       "name": "セダン・その他",
       "post_count": 2,
-      "total_views": 26746,
+      "total_views": 26779,
       "total_replies": 79,
       "posts": [
         "17982243338921102",
@@ -257,7 +259,7 @@
     {
       "name": "SUV・クロカン",
       "post_count": 3,
-      "total_views": 6919,
+      "total_views": 6921,
       "total_replies": 50,
       "posts": [
         "17955604968051279",
@@ -277,13 +279,6 @@
     }
   ],
   "queue": [
-    {
-      "date": "2026-12-16 08:00",
-      "weekday": "水",
-      "title": "トヨタ歴代ナンバーワン",
-      "status": "予約済み",
-      "media": "画像"
-    },
     {
       "date": "2026-12-16 20:00",
       "weekday": "水",
@@ -332,6 +327,27 @@
       "title": "所有年数",
       "status": "予約済み",
       "media": "テキスト"
+    },
+    {
+      "date": "2026-12-20 08:00",
+      "weekday": "日",
+      "title": "エコカー減税",
+      "status": "予約済み",
+      "media": "テキスト"
+    },
+    {
+      "date": "2026-12-20 20:00",
+      "weekday": "日",
+      "title": "冬のEV航続距離",
+      "status": "予約済み",
+      "media": "画像"
+    },
+    {
+      "date": "2026-12-21 08:00",
+      "weekday": "月",
+      "title": "新型ヤリス",
+      "status": "予約済み",
+      "media": "画像"
     }
   ]
 }
