@@ -1,15 +1,25 @@
 {
-  "generated_at": "2026-12-16T21:32:06.683891+09:00",
+  "generated_at": "2026-12-17T12:32:26.578296+09:00",
   "source": "Threads @car_voice_japan 公式インサイト取り込み",
   "followers": 148,
   "latest": [
     {
+      "id": "18021354557984844",
+      "title": "VW、結局どれが正解ですか？",
+      "posted_at": "2026-12-17 08:01",
+      "views": 2456,
+      "replies": 20,
+      "likes": 15,
+      "url": "https://www.threads.net/t/18021354557984844",
+      "lounge": "オーナーの声"
+    },
+    {
       "id": "18076738325787340",
       "title": "今の愛車、走行距離は何キロですか？",
       "posted_at": "2026-12-16 20:02",
-      "views": 293,
-      "replies": 14,
-      "likes": 2,
+      "views": 1443,
+      "replies": 31,
+      "likes": 11,
       "url": "https://www.threads.net/t/18076738325787340",
       "lounge": "オーナーの声"
     },
@@ -17,7 +27,7 @@
       "id": "18144512311545879",
       "title": "はじめまして、「クルマの本音」です🚙",
       "posted_at": "2026-12-16 08:32",
-      "views": 36,
+      "views": 40,
       "replies": 0,
       "likes": 0,
       "url": "https://www.threads.net/t/18144512311545879",
@@ -27,8 +37,8 @@
       "id": "18007518977806567",
       "title": "トヨタの歴代ナンバーワン、1台だけ選ぶならどれですか？",
       "posted_at": "2026-12-16 08:01",
-      "views": 642,
-      "replies": 10,
+      "views": 671,
+      "replies": 11,
       "likes": 1,
       "url": "https://www.threads.net/t/18007518977806567",
       "lounge": "オーナーの声"
@@ -37,7 +47,7 @@
       "id": "17960314242305151",
       "title": "BYDラッコ、出荷停止中って知ってましたか？",
       "posted_at": "2026-12-15 09:01",
-      "views": 12381,
+      "views": 12398,
       "replies": 96,
       "likes": 377,
       "url": "https://www.threads.net/t/17960314242305151",
@@ -47,30 +57,21 @@
       "id": "18208886698379154",
       "title": "新型スカイライン、MT設定ありで来ました。",
       "posted_at": "2026-12-14 18:50",
-      "views": 1714,
+      "views": 1716,
       "replies": 13,
       "likes": 11,
       "url": "https://www.threads.net/t/18208886698379154",
-      "lounge": "オーナーの声"
-    },
-    {
-      "id": "18119538008031670",
-      "title": "メルセデスの歴代ナンバーワン、1台だけ選ぶならどれですか？",
-      "posted_at": "2026-12-11 08:02",
-      "views": 69,
-      "replies": 0,
-      "likes": 1,
-      "url": "https://www.threads.net/t/18119538008031670",
       "lounge": "オーナーの声"
     }
   ],
   "lounges": [
     {
       "name": "オーナーの声",
-      "post_count": 79,
-      "total_views": 400398,
-      "total_replies": 1535,
+      "post_count": 80,
+      "total_views": 404133,
+      "total_replies": 1573,
       "posts": [
+        "18021354557984844",
         "18076738325787340",
         "18144512311545879",
         "18007518977806567",
@@ -155,7 +156,7 @@
     {
       "name": "日本車vs輸入車",
       "post_count": 3,
-      "total_views": 47770,
+      "total_views": 47771,
       "total_replies": 756,
       "posts": [
         "18122904551052718",
@@ -166,7 +167,7 @@
     {
       "name": "ジムニー",
       "post_count": 7,
-      "total_views": 48146,
+      "total_views": 48157,
       "total_replies": 395,
       "posts": [
         "18080958167735535",
@@ -190,7 +191,7 @@
     {
       "name": "スーパーカー・スポーツ",
       "post_count": 5,
-      "total_views": 22637,
+      "total_views": 22640,
       "total_replies": 187,
       "posts": [
         "18119639798122535",
@@ -203,7 +204,7 @@
     {
       "name": "EV・テスラ",
       "post_count": 6,
-      "total_views": 99032,
+      "total_views": 99037,
       "total_replies": 158,
       "posts": [
         "18102023288414388",
@@ -217,8 +218,8 @@
     {
       "name": "ミニバン・ファミリー",
       "post_count": 7,
-      "total_views": 114191,
-      "total_replies": 150,
+      "total_views": 114192,
+      "total_replies": 149,
       "posts": [
         "18142096996725879",
         "18649873486051055",
@@ -232,7 +233,7 @@
     {
       "name": "軽自動車",
       "post_count": 10,
-      "total_views": 46521,
+      "total_views": 46522,
       "total_replies": 145,
       "posts": [
         "17938539540142041",
@@ -250,7 +251,7 @@
     {
       "name": "セダン・その他",
       "post_count": 2,
-      "total_views": 26788,
+      "total_views": 26792,
       "total_replies": 79,
       "posts": [
         "17982243338921102",
@@ -260,7 +261,7 @@
     {
       "name": "SUV・クロカン",
       "post_count": 3,
-      "total_views": 6923,
+      "total_views": 6924,
       "total_replies": 50,
       "posts": [
         "17955604968051279",
@@ -280,13 +281,6 @@
     }
   ],
   "queue": [
-    {
-      "date": "2026-12-17 08:00",
-      "weekday": "木",
-      "title": "VW特集",
-      "status": "予約済み",
-      "media": "画像"
-    },
     {
       "date": "2026-12-17 20:00",
       "weekday": "木",
