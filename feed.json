@@ -1,13 +1,23 @@
 {
-  "generated_at": "2026-12-17T21:36:26.615546+09:00",
+  "generated_at": "2026-12-18T12:33:21.046194+09:00",
   "source": "Threads @car_voice_japan 公式インサイト取り込み",
   "followers": 151,
   "latest": [
     {
+      "id": "18156283720562142",
+      "title": "マツダの歴代ナンバーワン、1台だけ選ぶならどれですか？",
+      "posted_at": "2026-12-18 08:34",
+      "views": 626,
+      "replies": 21,
+      "likes": 14,
+      "url": "https://www.threads.net/t/18156283720562142",
+      "lounge": "オーナーの声"
+    },
+    {
       "id": "17870864502680587",
       "title": "ちなみに中の人はジムニーノマドを予約済みで、ディーラーからは約1年待ちと言われています。",
       "posted_at": "2026-12-17 20:21",
-      "views": 9,
+      "views": 24,
       "replies": 0,
       "likes": 0,
       "url": "https://www.threads.net/t/17870864502680587",
@@ -17,8 +27,8 @@
       "id": "18127538102282578",
       "title": "納車待ち、何ヶ月でしたか？",
       "posted_at": "2026-12-17 19:56",
-      "views": 37,
-      "replies": 3,
+      "views": 81,
+      "replies": 6,
       "likes": 0,
       "url": "https://www.threads.net/t/18127538102282578",
       "lounge": "オーナーの声"
@@ -27,8 +37,8 @@
       "id": "18077481659604220",
       "title": "光岡の新型LA1、わずか10日で200台完売しました。",
       "posted_at": "2026-12-17 14:20",
-      "views": 438,
-      "replies": 0,
+      "views": 475,
+      "replies": 1,
       "likes": 4,
       "url": "https://www.threads.net/t/18077481659604220",
       "lounge": "光岡"
@@ -37,9 +47,9 @@
       "id": "18021354557984844",
       "title": "VW、結局どれが正解ですか？",
       "posted_at": "2026-12-17 08:01",
-      "views": 9155,
-      "replies": 62,
-      "likes": 55,
+      "views": 13093,
+      "replies": 70,
+      "likes": 66,
       "url": "https://www.threads.net/t/18021354557984844",
       "lounge": "オーナーの声"
     },
@@ -47,30 +57,21 @@
       "id": "18076738325787340",
       "title": "今の愛車、走行距離は何キロですか？",
       "posted_at": "2026-12-16 20:02",
-      "views": 2352,
+      "views": 2400,
       "replies": 40,
       "likes": 16,
       "url": "https://www.threads.net/t/18076738325787340",
-      "lounge": "オーナーの声"
-    },
-    {
-      "id": "18144512311545879",
-      "title": "はじめまして、「クルマの本音」です🚙",
-      "posted_at": "2026-12-16 08:32",
-      "views": 50,
-      "replies": 0,
-      "likes": 0,
-      "url": "https://www.threads.net/t/18144512311545879",
       "lounge": "オーナーの声"
     }
   ],
   "lounges": [
     {
       "name": "オーナーの声",
-      "post_count": 81,
-      "total_views": 411993,
-      "total_replies": 1627,
+      "post_count": 82,
+      "total_views": 416869,
+      "total_replies": 1660,
       "posts": [
+        "18156283720562142",
         "18127538102282578",
         "18021354557984844",
         "18076738325787340",
@@ -157,8 +158,8 @@
     {
       "name": "日本車vs輸入車",
       "post_count": 3,
-      "total_views": 47783,
-      "total_replies": 756,
+      "total_views": 47791,
+      "total_replies": 754,
       "posts": [
         "18122904551052718",
         "18117438347156794",
@@ -168,7 +169,7 @@
     {
       "name": "ジムニー",
       "post_count": 8,
-      "total_views": 48192,
+      "total_views": 48240,
       "total_replies": 394,
       "posts": [
         "17870864502680587",
@@ -184,8 +185,8 @@
     {
       "name": "光岡",
       "post_count": 2,
-      "total_views": 14147,
-      "total_replies": 249,
+      "total_views": 14189,
+      "total_replies": 250,
       "posts": [
         "18077481659604220",
         "18154579591553281"
@@ -194,7 +195,7 @@
     {
       "name": "スーパーカー・スポーツ",
       "post_count": 5,
-      "total_views": 22645,
+      "total_views": 22653,
       "total_replies": 187,
       "posts": [
         "18119639798122535",
@@ -207,7 +208,7 @@
     {
       "name": "EV・テスラ",
       "post_count": 6,
-      "total_views": 99057,
+      "total_views": 99078,
       "total_replies": 158,
       "posts": [
         "18102023288414388",
@@ -221,7 +222,7 @@
     {
       "name": "ミニバン・ファミリー",
       "post_count": 7,
-      "total_views": 114204,
+      "total_views": 114217,
       "total_replies": 149,
       "posts": [
         "18142096996725879",
@@ -236,7 +237,7 @@
     {
       "name": "軽自動車",
       "post_count": 10,
-      "total_views": 46531,
+      "total_views": 46536,
       "total_replies": 145,
       "posts": [
         "17938539540142041",
@@ -254,7 +255,7 @@
     {
       "name": "セダン・その他",
       "post_count": 2,
-      "total_views": 26812,
+      "total_views": 26832,
       "total_replies": 79,
       "posts": [
         "17982243338921102",
@@ -264,7 +265,7 @@
     {
       "name": "SUV・クロカン",
       "post_count": 3,
-      "total_views": 6926,
+      "total_views": 6928,
       "total_replies": 50,
       "posts": [
         "17955604968051279",
@@ -284,13 +285,6 @@
     }
   ],
   "queue": [
-    {
-      "date": "2026-12-18 08:00",
-      "weekday": "金",
-      "title": "マツダ歴代ナンバーワン",
-      "status": "予約済み",
-      "media": "画像"
-    },
     {
       "date": "2026-12-18 20:00",
       "weekday": "金",
@@ -416,6 +410,13 @@
       "title": "来年乗り換えますか",
       "status": "予約済み",
       "media": "テキスト"
+    },
+    {
+      "date": "2026-12-28 08:00",
+      "weekday": "月",
+      "title": "スバル歴代ナンバーワン",
+      "status": "予約済み",
+      "media": "画像"
     }
   ]
 }
