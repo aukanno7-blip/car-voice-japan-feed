@@ -1,13 +1,23 @@
 {
-  "generated_at": "2026-12-20T12:31:30.655321+09:00",
+  "generated_at": "2026-12-20T21:32:00.819840+09:00",
   "source": "Threads @car_voice_japan 公式インサイト取り込み",
   "followers": 155,
   "latest": [
     {
+      "id": "18040494293891183",
+      "title": "冬のEV、航続距離が41%減るって知ってましたか？",
+      "posted_at": "2026-12-20 20:25",
+      "views": 1378,
+      "replies": 6,
+      "likes": 4,
+      "url": "https://www.threads.net/t/18040494293891183",
+      "lounge": "EV・テスラ"
+    },
+    {
       "id": "18118361003160393",
       "title": "同じクルマでも、登録日で重量税が変わるって知ってましたか？",
       "posted_at": "2026-12-20 12:15",
-      "views": 0,
+      "views": 217,
       "replies": 0,
       "likes": 0,
       "url": "https://www.threads.net/t/18118361003160393",
@@ -17,9 +27,9 @@
       "id": "18102420653120223",
       "title": "今の愛車、何年乗ってますか？",
       "posted_at": "2026-12-19 20:46",
-      "views": 362,
-      "replies": 1,
-      "likes": 5,
+      "views": 403,
+      "replies": 5,
+      "likes": 7,
       "url": "https://www.threads.net/t/18102420653120223",
       "lounge": "オーナーの声"
     },
@@ -27,9 +37,9 @@
       "id": "17971885671210001",
       "title": "ホンダの歴代ナンバーワン、1台だけ選ぶならどれですか？",
       "posted_at": "2026-12-19 08:09",
-      "views": 2656,
-      "replies": 45,
-      "likes": 19,
+      "views": 5890,
+      "replies": 72,
+      "likes": 37,
       "url": "https://www.threads.net/t/17971885671210001",
       "lounge": "オーナーの声"
     },
@@ -47,29 +57,19 @@
       "id": "18105692027544304",
       "title": "次期ハイエース、セミボンネット型になるそうです。",
       "posted_at": "2026-12-18 17:46",
-      "views": 13112,
+      "views": 13122,
       "replies": 9,
       "likes": 21,
       "url": "https://www.threads.net/t/18105692027544304",
       "lounge": "車中泊・バン"
-    },
-    {
-      "id": "18156283720562142",
-      "title": "マツダの歴代ナンバーワン、1台だけ選ぶならどれですか？",
-      "posted_at": "2026-12-18 08:34",
-      "views": 3674,
-      "replies": 97,
-      "likes": 94,
-      "url": "https://www.threads.net/t/18156283720562142",
-      "lounge": "オーナーの声"
     }
   ],
   "lounges": [
     {
       "name": "オーナーの声",
       "post_count": 86,
-      "total_views": 427680,
-      "total_replies": 1838,
+      "total_views": 431443,
+      "total_replies": 1870,
       "posts": [
         "18118361003160393",
         "18102420653120223",
@@ -162,7 +162,7 @@
     {
       "name": "日本車vs輸入車",
       "post_count": 3,
-      "total_views": 47809,
+      "total_views": 47818,
       "total_replies": 750,
       "posts": [
         "18122904551052718",
@@ -173,8 +173,8 @@
     {
       "name": "ジムニー",
       "post_count": 8,
-      "total_views": 48926,
-      "total_replies": 394,
+      "total_views": 48955,
+      "total_replies": 393,
       "posts": [
         "17870864502680587",
         "18080958167735535",
@@ -199,7 +199,7 @@
     {
       "name": "スーパーカー・スポーツ",
       "post_count": 5,
-      "total_views": 22667,
+      "total_views": 22671,
       "total_replies": 187,
       "posts": [
         "18119639798122535",
@@ -211,10 +211,11 @@
     },
     {
       "name": "EV・テスラ",
-      "post_count": 6,
-      "total_views": 99147,
-      "total_replies": 158,
+      "post_count": 7,
+      "total_views": 100555,
+      "total_replies": 164,
       "posts": [
+        "18040494293891183",
         "18102023288414388",
         "18120958892021342",
         "18132630940835055",
@@ -226,7 +227,7 @@
     {
       "name": "ミニバン・ファミリー",
       "post_count": 7,
-      "total_views": 114238,
+      "total_views": 114266,
       "total_replies": 149,
       "posts": [
         "18142096996725879",
@@ -241,7 +242,7 @@
     {
       "name": "軽自動車",
       "post_count": 10,
-      "total_views": 46567,
+      "total_views": 46574,
       "total_replies": 145,
       "posts": [
         "17938539540142041",
@@ -259,7 +260,7 @@
     {
       "name": "セダン・その他",
       "post_count": 2,
-      "total_views": 26893,
+      "total_views": 26924,
       "total_replies": 79,
       "posts": [
         "17982243338921102",
@@ -269,7 +270,7 @@
     {
       "name": "SUV・クロカン",
       "post_count": 3,
-      "total_views": 6935,
+      "total_views": 6937,
       "total_replies": 50,
       "posts": [
         "17955604968051279",
@@ -280,7 +281,7 @@
     {
       "name": "車中泊・バン",
       "post_count": 3,
-      "total_views": 13312,
+      "total_views": 13322,
       "total_replies": 9,
       "posts": [
         "18105692027544304",
@@ -291,18 +292,18 @@
   ],
   "queue": [
     {
-      "date": "2026-12-20 20:00",
-      "weekday": "日",
-      "title": "冬のEV航続距離",
-      "status": "予約済み",
-      "media": "画像"
-    },
-    {
       "date": "2026-12-21 08:00",
       "weekday": "月",
       "title": "新型ヤリス",
       "status": "予約済み",
       "media": "画像"
+    },
+    {
+      "date": "2026-12-21 20:00",
+      "weekday": "月",
+      "title": "今の愛車、何台目ですか？",
+      "status": "予約済み",
+      "media": "テキスト"
     },
     {
       "date": "2026-12-22 08:00",
