@@ -1,15 +1,25 @@
 {
-  "generated_at": "2026-12-19T21:32:52.627292+09:00",
+  "generated_at": "2026-12-20T12:31:30.655321+09:00",
   "source": "Threads @car_voice_japan 公式インサイト取り込み",
-  "followers": 153,
+  "followers": 155,
   "latest": [
+    {
+      "id": "18118361003160393",
+      "title": "同じクルマでも、登録日で重量税が変わるって知ってましたか？",
+      "posted_at": "2026-12-20 12:15",
+      "views": 0,
+      "replies": 0,
+      "likes": 0,
+      "url": "https://www.threads.net/t/18118361003160393",
+      "lounge": "オーナーの声"
+    },
     {
       "id": "18102420653120223",
       "title": "今の愛車、何年乗ってますか？",
       "posted_at": "2026-12-19 20:46",
-      "views": 206,
-      "replies": 0,
-      "likes": 2,
+      "views": 362,
+      "replies": 1,
+      "likes": 5,
       "url": "https://www.threads.net/t/18102420653120223",
       "lounge": "オーナーの声"
     },
@@ -17,9 +27,9 @@
       "id": "17971885671210001",
       "title": "ホンダの歴代ナンバーワン、1台だけ選ぶならどれですか？",
       "posted_at": "2026-12-19 08:09",
-      "views": 1364,
-      "replies": 28,
-      "likes": 9,
+      "views": 2656,
+      "replies": 45,
+      "likes": 19,
       "url": "https://www.threads.net/t/17971885671210001",
       "lounge": "オーナーの声"
     },
@@ -27,8 +37,8 @@
       "id": "18235006873331066",
       "title": "愛車の色、何色ですか？",
       "posted_at": "2026-12-18 20:12",
-      "views": 219,
-      "replies": 26,
+      "views": 225,
+      "replies": 27,
       "likes": 3,
       "url": "https://www.threads.net/t/18235006873331066",
       "lounge": "オーナーの声"
@@ -37,7 +47,7 @@
       "id": "18105692027544304",
       "title": "次期ハイエース、セミボンネット型になるそうです。",
       "posted_at": "2026-12-18 17:46",
-      "views": 13097,
+      "views": 13112,
       "replies": 9,
       "likes": 21,
       "url": "https://www.threads.net/t/18105692027544304",
@@ -47,30 +57,21 @@
       "id": "18156283720562142",
       "title": "マツダの歴代ナンバーワン、1台だけ選ぶならどれですか？",
       "posted_at": "2026-12-18 08:34",
-      "views": 3654,
-      "replies": 94,
+      "views": 3674,
+      "replies": 97,
       "likes": 94,
       "url": "https://www.threads.net/t/18156283720562142",
       "lounge": "オーナーの声"
-    },
-    {
-      "id": "17870864502680587",
-      "title": "ちなみに中の人はジムニーノマドを予約済みで、ディーラーからは約1年待ちと言われています。",
-      "posted_at": "2026-12-17 20:21",
-      "views": 636,
-      "replies": 0,
-      "likes": 0,
-      "url": "https://www.threads.net/t/17870864502680587",
-      "lounge": "ジムニー"
     }
   ],
   "lounges": [
     {
       "name": "オーナーの声",
-      "post_count": 85,
-      "total_views": 426060,
-      "total_replies": 1816,
+      "post_count": 86,
+      "total_views": 427680,
+      "total_replies": 1838,
       "posts": [
+        "18118361003160393",
         "18102420653120223",
         "17971885671210001",
         "18235006873331066",
@@ -172,7 +173,7 @@
     {
       "name": "ジムニー",
       "post_count": 8,
-      "total_views": 48917,
+      "total_views": 48926,
       "total_replies": 394,
       "posts": [
         "17870864502680587",
@@ -188,8 +189,8 @@
     {
       "name": "光岡",
       "post_count": 2,
-      "total_views": 14218,
-      "total_replies": 251,
+      "total_views": 14223,
+      "total_replies": 250,
       "posts": [
         "18077481659604220",
         "18154579591553281"
@@ -198,7 +199,7 @@
     {
       "name": "スーパーカー・スポーツ",
       "post_count": 5,
-      "total_views": 22666,
+      "total_views": 22667,
       "total_replies": 187,
       "posts": [
         "18119639798122535",
@@ -211,7 +212,7 @@
     {
       "name": "EV・テスラ",
       "post_count": 6,
-      "total_views": 99145,
+      "total_views": 99147,
       "total_replies": 158,
       "posts": [
         "18102023288414388",
@@ -225,7 +226,7 @@
     {
       "name": "ミニバン・ファミリー",
       "post_count": 7,
-      "total_views": 114237,
+      "total_views": 114238,
       "total_replies": 149,
       "posts": [
         "18142096996725879",
@@ -240,7 +241,7 @@
     {
       "name": "軽自動車",
       "post_count": 10,
-      "total_views": 46563,
+      "total_views": 46567,
       "total_replies": 145,
       "posts": [
         "17938539540142041",
@@ -279,7 +280,7 @@
     {
       "name": "車中泊・バン",
       "post_count": 3,
-      "total_views": 13297,
+      "total_views": 13312,
       "total_replies": 9,
       "posts": [
         "18105692027544304",
@@ -289,13 +290,6 @@
     }
   ],
   "queue": [
-    {
-      "date": "2026-12-20 08:00",
-      "weekday": "日",
-      "title": "エコカー減税",
-      "status": "予約済み",
-      "media": "テキスト"
-    },
     {
       "date": "2026-12-20 20:00",
       "weekday": "日",
@@ -407,6 +401,20 @@
       "title": "スズキ歴代ナンバーワン",
       "status": "予約済み",
       "media": "画像"
+    },
+    {
+      "date": "2026-12-30 08:00",
+      "weekday": "水",
+      "title": "今年一番盛り上がった車の話題",
+      "status": "予約済み",
+      "media": "画像（未着）"
+    },
+    {
+      "date": "2026-12-31 08:00",
+      "weekday": "木",
+      "title": "今年最後のドライブ",
+      "status": "予約済み",
+      "media": "画像（未着）"
     },
     {
       "date": "2027-01-04 08:00",
