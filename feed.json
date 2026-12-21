@@ -1,15 +1,45 @@
 {
-  "generated_at": "2026-12-21T12:32:02.701498+09:00",
+  "generated_at": "2026-12-21T21:32:33.080069+09:00",
   "source": "Threads @car_voice_japan 公式インサイト取り込み",
-  "followers": 155,
+  "followers": 156,
   "latest": [
+    {
+      "id": "18022417322967482",
+      "title": "今の愛車、何台目ですか？",
+      "posted_at": "2026-12-21 20:00",
+      "views": 1177,
+      "replies": 20,
+      "likes": 10,
+      "url": "https://www.threads.net/t/18022417322967482",
+      "lounge": "オーナーの声"
+    },
+    {
+      "id": "18087958562338390",
+      "title": "純正ディスプレイオーディオでYouTubeやNetflixを見たい人へ📺🚗",
+      "posted_at": "2026-12-21 15:21",
+      "views": 37,
+      "replies": 1,
+      "likes": 0,
+      "url": "https://www.threads.net/t/18087958562338390",
+      "lounge": "オーナーの声"
+    },
+    {
+      "id": "18663076192016056",
+      "title": "▼ 純正ディスプレイオーディオ動画視聴・30秒適合診断（全8メーカー早見表つき）",
+      "posted_at": "2026-12-21 15:21",
+      "views": 9,
+      "replies": 0,
+      "likes": 0,
+      "url": "https://www.threads.net/t/18663076192016056",
+      "lounge": "オーナーの声"
+    },
     {
       "id": "18043989260893203",
       "title": "ヤリス、7年ぶりのフルモデルチェンジが近づいてます。",
       "posted_at": "2026-12-21 08:01",
-      "views": 1872,
+      "views": 3140,
       "replies": 4,
-      "likes": 5,
+      "likes": 9,
       "url": "https://www.threads.net/t/18043989260893203",
       "lounge": "オーナーの声"
     },
@@ -17,9 +47,9 @@
       "id": "18040494293891183",
       "title": "冬のEV、航続距離が41%減るって知ってましたか？",
       "posted_at": "2026-12-20 20:25",
-      "views": 7574,
-      "replies": 8,
-      "likes": 19,
+      "views": 9449,
+      "replies": 10,
+      "likes": 23,
       "url": "https://www.threads.net/t/18040494293891183",
       "lounge": "EV・テスラ"
     },
@@ -27,50 +57,23 @@
       "id": "18118361003160393",
       "title": "同じクルマでも、登録日で重量税が変わるって知ってましたか？",
       "posted_at": "2026-12-20 12:15",
-      "views": 227,
+      "views": 230,
       "replies": 0,
       "likes": 0,
       "url": "https://www.threads.net/t/18118361003160393",
-      "lounge": "オーナーの声"
-    },
-    {
-      "id": "18102420653120223",
-      "title": "今の愛車、何年乗ってますか？",
-      "posted_at": "2026-12-19 20:46",
-      "views": 423,
-      "replies": 5,
-      "likes": 7,
-      "url": "https://www.threads.net/t/18102420653120223",
-      "lounge": "オーナーの声"
-    },
-    {
-      "id": "17971885671210001",
-      "title": "ホンダの歴代ナンバーワン、1台だけ選ぶならどれですか？",
-      "posted_at": "2026-12-19 08:09",
-      "views": 9036,
-      "replies": 89,
-      "likes": 67,
-      "url": "https://www.threads.net/t/17971885671210001",
-      "lounge": "オーナーの声"
-    },
-    {
-      "id": "18235006873331066",
-      "title": "愛車の色、何色ですか？",
-      "posted_at": "2026-12-18 20:12",
-      "views": 229,
-      "replies": 27,
-      "likes": 3,
-      "url": "https://www.threads.net/t/18235006873331066",
       "lounge": "オーナーの声"
     }
   ],
   "lounges": [
     {
       "name": "オーナーの声",
-      "post_count": 87,
-      "total_views": 436752,
-      "total_replies": 1900,
+      "post_count": 90,
+      "total_views": 440125,
+      "total_replies": 1926,
       "posts": [
+        "18022417322967482",
+        "18087958562338390",
+        "18663076192016056",
         "18043989260893203",
         "18118361003160393",
         "18102420653120223",
@@ -163,7 +166,7 @@
     {
       "name": "日本車vs輸入車",
       "post_count": 3,
-      "total_views": 47825,
+      "total_views": 47834,
       "total_replies": 750,
       "posts": [
         "18122904551052718",
@@ -174,7 +177,7 @@
     {
       "name": "ジムニー",
       "post_count": 8,
-      "total_views": 48978,
+      "total_views": 48998,
       "total_replies": 393,
       "posts": [
         "17870864502680587",
@@ -200,7 +203,7 @@
     {
       "name": "スーパーカー・スポーツ",
       "post_count": 5,
-      "total_views": 22674,
+      "total_views": 22678,
       "total_replies": 187,
       "posts": [
         "18119639798122535",
@@ -213,8 +216,8 @@
     {
       "name": "EV・テスラ",
       "post_count": 7,
-      "total_views": 106765,
-      "total_replies": 166,
+      "total_views": 108652,
+      "total_replies": 168,
       "posts": [
         "18040494293891183",
         "18102023288414388",
@@ -228,7 +231,7 @@
     {
       "name": "ミニバン・ファミリー",
       "post_count": 7,
-      "total_views": 114295,
+      "total_views": 114313,
       "total_replies": 149,
       "posts": [
         "18142096996725879",
@@ -243,7 +246,7 @@
     {
       "name": "軽自動車",
       "post_count": 10,
-      "total_views": 46584,
+      "total_views": 46589,
       "total_replies": 145,
       "posts": [
         "17938539540142041",
@@ -261,7 +264,7 @@
     {
       "name": "セダン・その他",
       "post_count": 2,
-      "total_views": 26953,
+      "total_views": 26978,
       "total_replies": 79,
       "posts": [
         "17982243338921102",
@@ -271,7 +274,7 @@
     {
       "name": "SUV・クロカン",
       "post_count": 3,
-      "total_views": 6941,
+      "total_views": 6944,
       "total_replies": 50,
       "posts": [
         "17955604968051279",
@@ -282,7 +285,7 @@
     {
       "name": "車中泊・バン",
       "post_count": 3,
-      "total_views": 13327,
+      "total_views": 13328,
       "total_replies": 9,
       "posts": [
         "18105692027544304",
@@ -292,13 +295,6 @@
     }
   ],
   "queue": [
-    {
-      "date": "2026-12-21 20:00",
-      "weekday": "月",
-      "title": "今の愛車、何台目ですか？",
-      "status": "アプリ投稿予定",
-      "media": "テキスト"
-    },
     {
       "date": "2026-12-22 08:00",
       "weekday": "火",
