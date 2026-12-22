@@ -1,15 +1,45 @@
 {
-  "generated_at": "2026-12-22T12:36:55.711677+09:00",
+  "generated_at": "2026-12-22T21:34:47.750087+09:00",
   "source": "Threads @car_voice_japan 公式インサイト取り込み",
-  "followers": 157,
+  "followers": 158,
   "latest": [
+    {
+      "id": "17945411223406086",
+      "title": "オイル交換、何キロごとにやってますか？",
+      "posted_at": "2026-12-22 20:16",
+      "views": 1700,
+      "replies": 16,
+      "likes": 5,
+      "url": "https://www.threads.net/t/17945411223406086",
+      "lounge": "オーナーの声"
+    },
+    {
+      "id": "17960026875299944",
+      "title": "2026年、このアカウントで一番盛り上がったクルマの話題TOP10を総決算しました🏆🚙",
+      "posted_at": "2026-12-22 17:46",
+      "views": 19,
+      "replies": 1,
+      "likes": 0,
+      "url": "https://www.threads.net/t/17960026875299944",
+      "lounge": "オーナーの声"
+    },
+    {
+      "id": "17890747719504238",
+      "title": "https://car-voice-japan.com/award-2026/",
+      "posted_at": "2026-12-22 17:46",
+      "views": 6,
+      "replies": 0,
+      "likes": 0,
+      "url": "https://www.threads.net/t/17890747719504238",
+      "lounge": "オーナーの声"
+    },
     {
       "id": "18106735694530947",
       "title": "走り屋の皆さんは何処の峠に通ってましたか？",
       "posted_at": "2026-12-22 08:01",
-      "views": 646,
-      "replies": 7,
-      "likes": 7,
+      "views": 1052,
+      "replies": 18,
+      "likes": 13,
       "url": "https://www.threads.net/t/18106735694530947",
       "lounge": "オーナーの声"
     },
@@ -17,9 +47,9 @@
       "id": "18022417322967482",
       "title": "今の愛車、何台目ですか？",
       "posted_at": "2026-12-21 20:00",
-      "views": 2601,
-      "replies": 39,
-      "likes": 15,
+      "views": 2897,
+      "replies": 43,
+      "likes": 16,
       "url": "https://www.threads.net/t/18022417322967482",
       "lounge": "オーナーの声"
     },
@@ -27,50 +57,23 @@
       "id": "18087958562338390",
       "title": "純正ディスプレイオーディオでYouTubeやNetflixを見たい人へ📺🚗",
       "posted_at": "2026-12-21 15:21",
-      "views": 47,
+      "views": 51,
       "replies": 1,
       "likes": 0,
       "url": "https://www.threads.net/t/18087958562338390",
       "lounge": "オーナーの声"
-    },
-    {
-      "id": "18663076192016056",
-      "title": "▼ 純正ディスプレイオーディオ動画視聴・30秒適合診断（全8メーカー早見表つき）",
-      "posted_at": "2026-12-21 15:21",
-      "views": 14,
-      "replies": 0,
-      "likes": 0,
-      "url": "https://www.threads.net/t/18663076192016056",
-      "lounge": "オーナーの声"
-    },
-    {
-      "id": "18043989260893203",
-      "title": "ヤリス、7年ぶりのフルモデルチェンジが近づいてます。",
-      "posted_at": "2026-12-21 08:01",
-      "views": 3543,
-      "replies": 4,
-      "likes": 10,
-      "url": "https://www.threads.net/t/18043989260893203",
-      "lounge": "オーナーの声"
-    },
-    {
-      "id": "18040494293891183",
-      "title": "冬のEV、航続距離が41%減るって知ってましたか？",
-      "posted_at": "2026-12-20 20:25",
-      "views": 9480,
-      "replies": 11,
-      "likes": 23,
-      "url": "https://www.threads.net/t/18040494293891183",
-      "lounge": "EV・テスラ"
     }
   ],
   "lounges": [
     {
       "name": "オーナーの声",
-      "post_count": 91,
-      "total_views": 443021,
-      "total_replies": 1953,
+      "post_count": 94,
+      "total_views": 445709,
+      "total_replies": 1991,
       "posts": [
+        "17945411223406086",
+        "17960026875299944",
+        "17890747719504238",
         "18106735694530947",
         "18022417322967482",
         "18087958562338390",
@@ -167,7 +170,7 @@
     {
       "name": "日本車vs輸入車",
       "post_count": 3,
-      "total_views": 47844,
+      "total_views": 47849,
       "total_replies": 750,
       "posts": [
         "18122904551052718",
@@ -178,7 +181,7 @@
     {
       "name": "ジムニー",
       "post_count": 8,
-      "total_views": 49033,
+      "total_views": 49054,
       "total_replies": 393,
       "posts": [
         "17870864502680587",
@@ -194,7 +197,7 @@
     {
       "name": "光岡",
       "post_count": 2,
-      "total_views": 14234,
+      "total_views": 14235,
       "total_replies": 250,
       "posts": [
         "18077481659604220",
@@ -204,7 +207,7 @@
     {
       "name": "スーパーカー・スポーツ",
       "post_count": 5,
-      "total_views": 22681,
+      "total_views": 22690,
       "total_replies": 187,
       "posts": [
         "18119639798122535",
@@ -217,8 +220,8 @@
     {
       "name": "EV・テスラ",
       "post_count": 7,
-      "total_views": 108702,
-      "total_replies": 169,
+      "total_views": 108725,
+      "total_replies": 171,
       "posts": [
         "18040494293891183",
         "18102023288414388",
@@ -232,7 +235,7 @@
     {
       "name": "ミニバン・ファミリー",
       "post_count": 7,
-      "total_views": 114327,
+      "total_views": 114342,
       "total_replies": 149,
       "posts": [
         "18142096996725879",
@@ -247,7 +250,7 @@
     {
       "name": "軽自動車",
       "post_count": 10,
-      "total_views": 46593,
+      "total_views": 46608,
       "total_replies": 145,
       "posts": [
         "17938539540142041",
@@ -265,7 +268,7 @@
     {
       "name": "セダン・その他",
       "post_count": 2,
-      "total_views": 27005,
+      "total_views": 27027,
       "total_replies": 79,
       "posts": [
         "17982243338921102",
@@ -275,7 +278,7 @@
     {
       "name": "SUV・クロカン",
       "post_count": 3,
-      "total_views": 6947,
+      "total_views": 6948,
       "total_replies": 50,
       "posts": [
         "17955604968051279",
@@ -286,7 +289,7 @@
     {
       "name": "車中泊・バン",
       "post_count": 3,
-      "total_views": 13335,
+      "total_views": 13339,
       "total_replies": 9,
       "posts": [
         "18105692027544304",
@@ -297,18 +300,11 @@
   ],
   "queue": [
     {
-      "date": "2026-12-22 20:00",
-      "weekday": "火",
-      "title": "オイル交換",
-      "status": "予約済み",
-      "media": "テキスト"
-    },
-    {
       "date": "2026-12-23 08:00",
       "weekday": "水",
       "title": "次の1台",
       "status": "予約済み",
-      "media": "画像（未着）"
+      "media": "画像"
     },
     {
       "date": "2026-12-23 20:00",
@@ -322,7 +318,7 @@
       "weekday": "木",
       "title": "冬のドライブ",
       "status": "予約済み",
-      "media": "画像（未着）"
+      "media": "画像"
     },
     {
       "date": "2026-12-24 20:00",
