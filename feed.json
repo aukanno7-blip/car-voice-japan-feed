@@ -1,13 +1,23 @@
 {
-  "generated_at": "2026-12-23T12:33:34.237682+09:00",
+  "generated_at": "2026-12-23T21:31:39.953833+09:00",
   "source": "Threads @car_voice_japan 公式インサイト取り込み",
-  "followers": 160,
+  "followers": 161,
   "latest": [
+    {
+      "id": "18510027055110729",
+      "title": "クルマの維持費、月いくらかかってますか？",
+      "posted_at": "2026-12-23 20:35",
+      "views": 469,
+      "replies": 0,
+      "likes": 0,
+      "url": "https://www.threads.net/t/18510027055110729",
+      "lounge": "オーナーの声"
+    },
     {
       "id": "18137282386615225",
       "title": "年末年始の帰省・スキーで大雪立ち往生やバッテリー上がりが毎年ニュースになります🥶🚗",
       "posted_at": "2026-12-23 12:00",
-      "views": 4,
+      "views": 15,
       "replies": 1,
       "likes": 0,
       "url": "https://www.threads.net/t/18137282386615225",
@@ -17,7 +27,7 @@
       "id": "17905687455387847",
       "title": "https://car-voice-japan.com/winter-drive-check/",
       "posted_at": "2026-12-23 12:00",
-      "views": 1,
+      "views": 9,
       "replies": 0,
       "likes": 0,
       "url": "https://www.threads.net/t/17905687455387847",
@@ -27,8 +37,8 @@
       "id": "18124458518518955",
       "title": "次の1台、もう決めてますか？",
       "posted_at": "2026-12-23 08:00",
-      "views": 495,
-      "replies": 1,
+      "views": 525,
+      "replies": 7,
       "likes": 3,
       "url": "https://www.threads.net/t/18124458518518955",
       "lounge": "オーナーの声"
@@ -37,9 +47,9 @@
       "id": "17945411223406086",
       "title": "オイル交換、何キロごとにやってますか？",
       "posted_at": "2026-12-22 20:16",
-      "views": 9715,
-      "replies": 35,
-      "likes": 18,
+      "views": 13677,
+      "replies": 40,
+      "likes": 21,
       "url": "https://www.threads.net/t/17945411223406086",
       "lounge": "オーナーの声"
     },
@@ -47,30 +57,21 @@
       "id": "17960026875299944",
       "title": "2026年、このアカウントで一番盛り上がったクルマの話題TOP10を総決算しました🏆🚙",
       "posted_at": "2026-12-22 17:46",
-      "views": 31,
+      "views": 38,
       "replies": 1,
       "likes": 1,
       "url": "https://www.threads.net/t/17960026875299944",
-      "lounge": "オーナーの声"
-    },
-    {
-      "id": "17890747719504238",
-      "title": "https://car-voice-japan.com/award-2026/",
-      "posted_at": "2026-12-22 17:46",
-      "views": 15,
-      "replies": 0,
-      "likes": 0,
-      "url": "https://www.threads.net/t/17890747719504238",
       "lounge": "オーナーの声"
     }
   ],
   "lounges": [
     {
       "name": "オーナーの声",
-      "post_count": 97,
-      "total_views": 455101,
-      "total_replies": 2025,
+      "post_count": 98,
+      "total_views": 459864,
+      "total_replies": 2043,
       "posts": [
+        "18510027055110729",
         "18137282386615225",
         "17905687455387847",
         "18124458518518955",
@@ -173,7 +174,7 @@
     {
       "name": "日本車vs輸入車",
       "post_count": 3,
-      "total_views": 47854,
+      "total_views": 47857,
       "total_replies": 750,
       "posts": [
         "18122904551052718",
@@ -184,7 +185,7 @@
     {
       "name": "ジムニー",
       "post_count": 8,
-      "total_views": 49067,
+      "total_views": 49082,
       "total_replies": 393,
       "posts": [
         "17870864502680587",
@@ -200,7 +201,7 @@
     {
       "name": "光岡",
       "post_count": 2,
-      "total_views": 14238,
+      "total_views": 14242,
       "total_replies": 249,
       "posts": [
         "18077481659604220",
@@ -210,7 +211,7 @@
     {
       "name": "スーパーカー・スポーツ",
       "post_count": 5,
-      "total_views": 22694,
+      "total_views": 22700,
       "total_replies": 187,
       "posts": [
         "18119639798122535",
@@ -223,7 +224,7 @@
     {
       "name": "EV・テスラ",
       "post_count": 7,
-      "total_views": 108753,
+      "total_views": 108779,
       "total_replies": 171,
       "posts": [
         "18040494293891183",
@@ -238,7 +239,7 @@
     {
       "name": "ミニバン・ファミリー",
       "post_count": 7,
-      "total_views": 114350,
+      "total_views": 114363,
       "total_replies": 149,
       "posts": [
         "18142096996725879",
@@ -253,7 +254,7 @@
     {
       "name": "軽自動車",
       "post_count": 10,
-      "total_views": 46608,
+      "total_views": 46618,
       "total_replies": 145,
       "posts": [
         "17938539540142041",
@@ -271,7 +272,7 @@
     {
       "name": "セダン・その他",
       "post_count": 2,
-      "total_views": 27043,
+      "total_views": 27053,
       "total_replies": 79,
       "posts": [
         "17982243338921102",
@@ -292,7 +293,7 @@
     {
       "name": "車中泊・バン",
       "post_count": 3,
-      "total_views": 13342,
+      "total_views": 13345,
       "total_replies": 9,
       "posts": [
         "18105692027544304",
@@ -302,13 +303,6 @@
     }
   ],
   "queue": [
-    {
-      "date": "2026-12-23 20:00",
-      "weekday": "水",
-      "title": "維持費",
-      "status": "予約済み",
-      "media": "テキスト"
-    },
     {
       "date": "2026-12-24 08:00",
       "weekday": "木",
