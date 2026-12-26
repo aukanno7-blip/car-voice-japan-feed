@@ -1,15 +1,35 @@
 {
-  "generated_at": "2026-12-25T21:34:01.315292+09:00",
+  "generated_at": "2026-12-26T12:32:38.357117+09:00",
   "source": "Threads @car_voice_japan 公式インサイト取り込み",
-  "followers": 162,
+  "followers": 165,
   "latest": [
+    {
+      "id": "18114607864929282",
+      "title": "ジムニーの顔の話、想像以上に意見が分かれました🚙",
+      "posted_at": "2026-12-26 08:53",
+      "views": 32,
+      "replies": 0,
+      "likes": 0,
+      "url": "https://www.threads.net/t/18114607864929282",
+      "lounge": "ジムニー"
+    },
+    {
+      "id": "17924992665531489",
+      "title": "軽自動車、結局どれが正解ですか？",
+      "posted_at": "2026-12-26 08:02",
+      "views": 5596,
+      "replies": 13,
+      "likes": 5,
+      "url": "https://www.threads.net/t/17924992665531489",
+      "lounge": "軽自動車"
+    },
     {
       "id": "17957011422051296",
       "title": "年末の洗車、いつやりますか？",
       "posted_at": "2026-12-25 21:01",
-      "views": 59,
-      "replies": 2,
-      "likes": 4,
+      "views": 2326,
+      "replies": 16,
+      "likes": 15,
       "url": "https://www.threads.net/t/17957011422051296",
       "lounge": "オーナーの声"
     },
@@ -17,9 +37,9 @@
       "id": "18662832046034650",
       "title": "ジムニー6型、ついに顔が変わるかもしれません。",
       "posted_at": "2026-12-25 08:00",
-      "views": 10099,
-      "replies": 16,
-      "likes": 17,
+      "views": 14725,
+      "replies": 20,
+      "likes": 26,
       "url": "https://www.threads.net/t/18662832046034650",
       "lounge": "ジムニー"
     },
@@ -27,8 +47,8 @@
       "id": "18420242512089620",
       "title": "今年一番長く走った日、何キロでしたか？",
       "posted_at": "2026-12-24 19:57",
-      "views": 1752,
-      "replies": 18,
+      "views": 1778,
+      "replies": 20,
       "likes": 5,
       "url": "https://www.threads.net/t/18420242512089620",
       "lounge": "オーナーの声"
@@ -37,30 +57,10 @@
       "id": "18385389523240831",
       "title": "BMW iX3、日本カー・オブ・ザ・イヤー史上初の3冠です。",
       "posted_at": "2026-12-24 08:00",
-      "views": 36,
+      "views": 53,
       "replies": 2,
       "likes": 0,
       "url": "https://www.threads.net/t/18385389523240831",
-      "lounge": "オーナーの声"
-    },
-    {
-      "id": "18510027055110729",
-      "title": "クルマの維持費、月いくらかかってますか？",
-      "posted_at": "2026-12-23 20:35",
-      "views": 803,
-      "replies": 2,
-      "likes": 0,
-      "url": "https://www.threads.net/t/18510027055110729",
-      "lounge": "オーナーの声"
-    },
-    {
-      "id": "18137282386615225",
-      "title": "年末年始の帰省・スキーで大雪立ち往生やバッテリー上がりが毎年ニュースになります🥶🚗",
-      "posted_at": "2026-12-23 12:00",
-      "views": 32,
-      "replies": 1,
-      "likes": 0,
-      "url": "https://www.threads.net/t/18137282386615225",
       "lounge": "オーナーの声"
     }
   ],
@@ -68,8 +68,8 @@
     {
       "name": "オーナーの声",
       "post_count": 101,
-      "total_views": 462736,
-      "total_replies": 2088,
+      "total_views": 465484,
+      "total_replies": 2109,
       "posts": [
         "17957011422051296",
         "18420242512089620",
@@ -177,7 +177,7 @@
     {
       "name": "日本車vs輸入車",
       "post_count": 3,
-      "total_views": 47867,
+      "total_views": 47878,
       "total_replies": 749,
       "posts": [
         "18122904551052718",
@@ -187,10 +187,11 @@
     },
     {
       "name": "ジムニー",
-      "post_count": 9,
-      "total_views": 59226,
-      "total_replies": 409,
+      "post_count": 10,
+      "total_views": 63921,
+      "total_replies": 413,
       "posts": [
+        "18114607864929282",
         "18662832046034650",
         "17870864502680587",
         "18080958167735535",
@@ -205,7 +206,7 @@
     {
       "name": "光岡",
       "post_count": 2,
-      "total_views": 14246,
+      "total_views": 14255,
       "total_replies": 248,
       "posts": [
         "18077481659604220",
@@ -215,8 +216,8 @@
     {
       "name": "スーパーカー・スポーツ",
       "post_count": 5,
-      "total_views": 22721,
-      "total_replies": 187,
+      "total_views": 22729,
+      "total_replies": 186,
       "posts": [
         "18119639798122535",
         "18095543639693449",
@@ -228,7 +229,7 @@
     {
       "name": "EV・テスラ",
       "post_count": 7,
-      "total_views": 108839,
+      "total_views": 108877,
       "total_replies": 171,
       "posts": [
         "18040494293891183",
@@ -241,26 +242,12 @@
       ]
     },
     {
-      "name": "ミニバン・ファミリー",
-      "post_count": 7,
-      "total_views": 114386,
-      "total_replies": 149,
-      "posts": [
-        "18142096996725879",
-        "18649873486051055",
-        "18130200937768882",
-        "18103792373379359",
-        "18026170616873641",
-        "18098378387093063",
-        "18209312983366478"
-      ]
-    },
-    {
       "name": "軽自動車",
-      "post_count": 10,
-      "total_views": 46637,
-      "total_replies": 145,
+      "post_count": 11,
+      "total_views": 52242,
+      "total_replies": 158,
       "posts": [
+        "17924992665531489",
         "17938539540142041",
         "17895241377615726",
         "17868601572676567",
@@ -274,9 +261,24 @@
       ]
     },
     {
+      "name": "ミニバン・ファミリー",
+      "post_count": 7,
+      "total_views": 114404,
+      "total_replies": 149,
+      "posts": [
+        "18142096996725879",
+        "18649873486051055",
+        "18130200937768882",
+        "18103792373379359",
+        "18026170616873641",
+        "18098378387093063",
+        "18209312983366478"
+      ]
+    },
+    {
       "name": "セダン・その他",
       "post_count": 2,
-      "total_views": 27079,
+      "total_views": 27098,
       "total_replies": 79,
       "posts": [
         "17982243338921102",
@@ -286,7 +288,7 @@
     {
       "name": "SUV・クロカン",
       "post_count": 3,
-      "total_views": 6957,
+      "total_views": 6960,
       "total_replies": 50,
       "posts": [
         "17955604968051279",
@@ -297,7 +299,7 @@
     {
       "name": "車中泊・バン",
       "post_count": 3,
-      "total_views": 13354,
+      "total_views": 13360,
       "total_replies": 9,
       "posts": [
         "18105692027544304",
@@ -307,13 +309,6 @@
     }
   ],
   "queue": [
-    {
-      "date": "2026-12-26 08:00",
-      "weekday": "土",
-      "title": "軽自動車",
-      "status": "予約済み",
-      "media": "画像"
-    },
     {
       "date": "2026-12-26 20:00",
       "weekday": "土",
