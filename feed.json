@@ -1,13 +1,23 @@
 {
-  "generated_at": "2026-12-27T12:31:23.421767+09:00",
+  "generated_at": "2026-12-27T21:34:36.653406+09:00",
   "source": "Threads @car_voice_japan 公式インサイト取り込み",
-  "followers": 166,
+  "followers": 167,
   "latest": [
+    {
+      "id": "18142720105645899",
+      "title": "来年、乗り換えますか？",
+      "posted_at": "2026-12-27 20:13",
+      "views": 845,
+      "replies": 0,
+      "likes": 1,
+      "url": "https://www.threads.net/t/18142720105645899",
+      "lounge": "オーナーの声"
+    },
     {
       "id": "17915055678598566",
       "title": "愛車との今年一番の思い出、何ですか？",
       "posted_at": "2026-12-27 07:59",
-      "views": 56,
+      "views": 64,
       "replies": 2,
       "likes": 3,
       "url": "https://www.threads.net/t/17915055678598566",
@@ -17,7 +27,7 @@
       "id": "17924271549508117",
       "title": "来年の車検、いくら覚悟してますか？",
       "posted_at": "2026-12-26 20:44",
-      "views": 2280,
+      "views": 2473,
       "replies": 13,
       "likes": 4,
       "url": "https://www.threads.net/t/17924271549508117",
@@ -27,7 +37,7 @@
       "id": "18114607864929282",
       "title": "ジムニーの顔の話、想像以上に意見が分かれました🚙",
       "posted_at": "2026-12-26 08:53",
-      "views": 59,
+      "views": 60,
       "replies": 0,
       "likes": 0,
       "url": "https://www.threads.net/t/18114607864929282",
@@ -37,8 +47,8 @@
       "id": "17924992665531489",
       "title": "軽自動車、結局どれが正解ですか？",
       "posted_at": "2026-12-26 08:02",
-      "views": 26976,
-      "replies": 19,
+      "views": 27047,
+      "replies": 20,
       "likes": 26,
       "url": "https://www.threads.net/t/17924992665531489",
       "lounge": "軽自動車"
@@ -47,30 +57,21 @@
       "id": "17957011422051296",
       "title": "年末の洗車、いつやりますか？",
       "posted_at": "2026-12-25 21:01",
-      "views": 5198,
+      "views": 5219,
       "replies": 17,
       "likes": 18,
       "url": "https://www.threads.net/t/17957011422051296",
       "lounge": "オーナーの声"
-    },
-    {
-      "id": "18662832046034650",
-      "title": "ジムニー6型、ついに顔が変わるかもしれません。",
-      "posted_at": "2026-12-25 08:00",
-      "views": 14901,
-      "replies": 20,
-      "likes": 26,
-      "url": "https://www.threads.net/t/18662832046034650",
-      "lounge": "ジムニー"
     }
   ],
   "lounges": [
     {
       "name": "オーナーの声",
-      "post_count": 103,
-      "total_views": 471126,
-      "total_replies": 2133,
+      "post_count": 104,
+      "total_views": 472422,
+      "total_replies": 2142,
       "posts": [
+        "18142720105645899",
         "17915055678598566",
         "17924271549508117",
         "17957011422051296",
@@ -179,7 +180,7 @@
     {
       "name": "日本車vs輸入車",
       "post_count": 3,
-      "total_views": 47896,
+      "total_views": 47911,
       "total_replies": 749,
       "posts": [
         "18122904551052718",
@@ -190,7 +191,7 @@
     {
       "name": "ジムニー",
       "post_count": 10,
-      "total_views": 64173,
+      "total_views": 64207,
       "total_replies": 413,
       "posts": [
         "18114607864929282",
@@ -208,7 +209,7 @@
     {
       "name": "光岡",
       "post_count": 2,
-      "total_views": 14273,
+      "total_views": 14275,
       "total_replies": 248,
       "posts": [
         "18077481659604220",
@@ -218,7 +219,7 @@
     {
       "name": "スーパーカー・スポーツ",
       "post_count": 5,
-      "total_views": 22747,
+      "total_views": 22753,
       "total_replies": 185,
       "posts": [
         "18119639798122535",
@@ -231,7 +232,7 @@
     {
       "name": "EV・テスラ",
       "post_count": 7,
-      "total_views": 108923,
+      "total_views": 108957,
       "total_replies": 171,
       "posts": [
         "18040494293891183",
@@ -246,8 +247,8 @@
     {
       "name": "軽自動車",
       "post_count": 11,
-      "total_views": 73633,
-      "total_replies": 164,
+      "total_views": 73710,
+      "total_replies": 165,
       "posts": [
         "17924992665531489",
         "17938539540142041",
@@ -265,7 +266,7 @@
     {
       "name": "ミニバン・ファミリー",
       "post_count": 7,
-      "total_views": 114441,
+      "total_views": 114460,
       "total_replies": 149,
       "posts": [
         "18142096996725879",
@@ -280,7 +281,7 @@
     {
       "name": "セダン・その他",
       "post_count": 2,
-      "total_views": 27131,
+      "total_views": 27148,
       "total_replies": 79,
       "posts": [
         "17982243338921102",
@@ -311,13 +312,6 @@
     }
   ],
   "queue": [
-    {
-      "date": "2026-12-27 20:00",
-      "weekday": "日",
-      "title": "来年乗り換えますか",
-      "status": "予約済み",
-      "media": "テキスト"
-    },
     {
       "date": "2026-12-28 08:00",
       "weekday": "月",
