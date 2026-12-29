@@ -1,13 +1,23 @@
 {
-  "generated_at": "2026-12-28T21:35:54.346460+09:00",
+  "generated_at": "2026-12-29T12:33:36.202481+09:00",
   "source": "Threads @car_voice_japan 公式インサイト取り込み",
-  "followers": 168,
+  "followers": 169,
   "latest": [
+    {
+      "id": "18134181322867133",
+      "title": "スズキの歴代ナンバーワン、1台だけ選ぶならどれですか？",
+      "posted_at": "2026-12-29 08:00",
+      "views": 1412,
+      "replies": 10,
+      "likes": 6,
+      "url": "https://www.threads.net/t/18134181322867133",
+      "lounge": "オーナーの声"
+    },
     {
       "id": "18067892003565484",
       "title": "スバル編、たくさんの声ありがとうございます🚙",
       "posted_at": "2026-12-28 18:38",
-      "views": 236,
+      "views": 757,
       "replies": 0,
       "likes": 0,
       "url": "https://www.threads.net/t/18067892003565484",
@@ -17,9 +27,9 @@
       "id": "18112639499200769",
       "title": "スバルの歴代ナンバーワン、1台だけ選ぶならどれですか？",
       "posted_at": "2026-12-28 08:01",
-      "views": 12228,
-      "replies": 60,
-      "likes": 75,
+      "views": 16206,
+      "replies": 71,
+      "likes": 95,
       "url": "https://www.threads.net/t/18112639499200769",
       "lounge": "オーナーの声"
     },
@@ -27,7 +37,7 @@
       "id": "18142720105645899",
       "title": "来年、乗り換えますか？",
       "posted_at": "2026-12-27 20:13",
-      "views": 1061,
+      "views": 1067,
       "replies": 0,
       "likes": 1,
       "url": "https://www.threads.net/t/18142720105645899",
@@ -37,7 +47,7 @@
       "id": "17915055678598566",
       "title": "愛車との今年一番の思い出、何ですか？",
       "posted_at": "2026-12-27 07:59",
-      "views": 73,
+      "views": 75,
       "replies": 2,
       "likes": 3,
       "url": "https://www.threads.net/t/17915055678598566",
@@ -47,30 +57,21 @@
       "id": "17924271549508117",
       "title": "来年の車検、いくら覚悟してますか？",
       "posted_at": "2026-12-26 20:44",
-      "views": 2485,
+      "views": 2486,
       "replies": 13,
       "likes": 4,
       "url": "https://www.threads.net/t/17924271549508117",
       "lounge": "オーナーの声"
-    },
-    {
-      "id": "18114607864929282",
-      "title": "ジムニーの顔の話、想像以上に意見が分かれました🚙",
-      "posted_at": "2026-12-26 08:53",
-      "views": 63,
-      "replies": 0,
-      "likes": 0,
-      "url": "https://www.threads.net/t/18114607864929282",
-      "lounge": "ジムニー"
     }
   ],
   "lounges": [
     {
       "name": "オーナーの声",
-      "post_count": 106,
-      "total_views": 485594,
-      "total_replies": 2205,
+      "post_count": 107,
+      "total_views": 491756,
+      "total_replies": 2232,
       "posts": [
+        "18134181322867133",
         "18067892003565484",
         "18112639499200769",
         "18142720105645899",
@@ -182,7 +183,7 @@
     {
       "name": "日本車vs輸入車",
       "post_count": 3,
-      "total_views": 47939,
+      "total_views": 47954,
       "total_replies": 749,
       "posts": [
         "18122904551052718",
@@ -193,7 +194,7 @@
     {
       "name": "ジムニー",
       "post_count": 10,
-      "total_views": 64263,
+      "total_views": 64311,
       "total_replies": 413,
       "posts": [
         "18114607864929282",
@@ -211,7 +212,7 @@
     {
       "name": "光岡",
       "post_count": 2,
-      "total_views": 14293,
+      "total_views": 14302,
       "total_replies": 248,
       "posts": [
         "18077481659604220",
@@ -221,7 +222,7 @@
     {
       "name": "スーパーカー・スポーツ",
       "post_count": 5,
-      "total_views": 22765,
+      "total_views": 22769,
       "total_replies": 185,
       "posts": [
         "18119639798122535",
@@ -234,7 +235,7 @@
     {
       "name": "EV・テスラ",
       "post_count": 7,
-      "total_views": 109003,
+      "total_views": 109031,
       "total_replies": 171,
       "posts": [
         "18040494293891183",
@@ -249,7 +250,7 @@
     {
       "name": "軽自動車",
       "post_count": 11,
-      "total_views": 73756,
+      "total_views": 73773,
       "total_replies": 165,
       "posts": [
         "17924992665531489",
@@ -268,7 +269,7 @@
     {
       "name": "ミニバン・ファミリー",
       "post_count": 7,
-      "total_views": 114484,
+      "total_views": 114492,
       "total_replies": 149,
       "posts": [
         "18142096996725879",
@@ -283,7 +284,7 @@
     {
       "name": "セダン・その他",
       "post_count": 2,
-      "total_views": 27208,
+      "total_views": 27223,
       "total_replies": 79,
       "posts": [
         "17982243338921102",
@@ -293,7 +294,7 @@
     {
       "name": "SUV・クロカン",
       "post_count": 3,
-      "total_views": 6966,
+      "total_views": 6968,
       "total_replies": 50,
       "posts": [
         "17955604968051279",
@@ -314,13 +315,6 @@
     }
   ],
   "queue": [
-    {
-      "date": "2026-12-29 08:00",
-      "weekday": "火",
-      "title": "スズキ歴代ナンバーワン",
-      "status": "予約済み",
-      "media": "画像"
-    },
     {
       "date": "2026-12-30 08:00",
       "weekday": "水",
