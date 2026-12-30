@@ -1,15 +1,45 @@
 {
-  "generated_at": "2026-12-29T21:32:35.285961+09:00",
+  "generated_at": "2026-12-30T12:32:21.341299+09:00",
   "source": "Threads @car_voice_japan 公式インサイト取り込み",
   "followers": 169,
   "latest": [
     {
+      "id": "18202095115403614",
+      "title": "「年収◯◯万円でアルファード・ランクル・レクサスって正直無謀？」💰🚗",
+      "posted_at": "2026-12-30 12:00",
+      "views": 3,
+      "replies": 1,
+      "likes": 0,
+      "url": "https://www.threads.net/t/18202095115403614",
+      "lounge": "SUV・クロカン"
+    },
+    {
+      "id": "17960595555035729",
+      "title": "https://car-voice-japan.com/income-car-check/",
+      "posted_at": "2026-12-30 12:00",
+      "views": 0,
+      "replies": 0,
+      "likes": 0,
+      "url": "https://www.threads.net/t/17960595555035729",
+      "lounge": "オーナーの声"
+    },
+    {
+      "id": "17960831661342607",
+      "title": "今年一番盛り上がった車の話題、何でしたか？",
+      "posted_at": "2026-12-30 08:37",
+      "views": 906,
+      "replies": 2,
+      "likes": 1,
+      "url": "https://www.threads.net/t/17960831661342607",
+      "lounge": "オーナーの声"
+    },
+    {
       "id": "18134181322867133",
       "title": "スズキの歴代ナンバーワン、1台だけ選ぶならどれですか？",
       "posted_at": "2026-12-29 08:00",
-      "views": 1731,
-      "replies": 12,
-      "likes": 9,
+      "views": 2099,
+      "replies": 19,
+      "likes": 10,
       "url": "https://www.threads.net/t/18134181322867133",
       "lounge": "オーナーの声"
     },
@@ -17,7 +47,7 @@
       "id": "18067892003565484",
       "title": "スバル編、たくさんの声ありがとうございます🚙",
       "posted_at": "2026-12-28 18:38",
-      "views": 765,
+      "views": 771,
       "replies": 0,
       "likes": 0,
       "url": "https://www.threads.net/t/18067892003565484",
@@ -27,50 +57,22 @@
       "id": "18112639499200769",
       "title": "スバルの歴代ナンバーワン、1台だけ選ぶならどれですか？",
       "posted_at": "2026-12-28 08:01",
-      "views": 16265,
-      "replies": 71,
+      "views": 16296,
+      "replies": 73,
       "likes": 95,
       "url": "https://www.threads.net/t/18112639499200769",
-      "lounge": "オーナーの声"
-    },
-    {
-      "id": "18142720105645899",
-      "title": "来年、乗り換えますか？",
-      "posted_at": "2026-12-27 20:13",
-      "views": 1071,
-      "replies": 0,
-      "likes": 1,
-      "url": "https://www.threads.net/t/18142720105645899",
-      "lounge": "オーナーの声"
-    },
-    {
-      "id": "17915055678598566",
-      "title": "愛車との今年一番の思い出、何ですか？",
-      "posted_at": "2026-12-27 07:59",
-      "views": 77,
-      "replies": 2,
-      "likes": 3,
-      "url": "https://www.threads.net/t/17915055678598566",
-      "lounge": "オーナーの声"
-    },
-    {
-      "id": "17924271549508117",
-      "title": "来年の車検、いくら覚悟してますか？",
-      "posted_at": "2026-12-26 20:44",
-      "views": 2490,
-      "replies": 13,
-      "likes": 4,
-      "url": "https://www.threads.net/t/17924271549508117",
       "lounge": "オーナーの声"
     }
   ],
   "lounges": [
     {
       "name": "オーナーの声",
-      "post_count": 107,
-      "total_views": 492424,
-      "total_replies": 2234,
+      "post_count": 109,
+      "total_views": 494045,
+      "total_replies": 2256,
       "posts": [
+        "17960595555035729",
+        "17960831661342607",
         "18134181322867133",
         "18067892003565484",
         "18112639499200769",
@@ -183,7 +185,7 @@
     {
       "name": "日本車vs輸入車",
       "post_count": 3,
-      "total_views": 47965,
+      "total_views": 47984,
       "total_replies": 749,
       "posts": [
         "18122904551052718",
@@ -194,7 +196,7 @@
     {
       "name": "ジムニー",
       "post_count": 10,
-      "total_views": 64336,
+      "total_views": 64382,
       "total_replies": 413,
       "posts": [
         "18114607864929282",
@@ -212,7 +214,7 @@
     {
       "name": "光岡",
       "post_count": 2,
-      "total_views": 14310,
+      "total_views": 14313,
       "total_replies": 248,
       "posts": [
         "18077481659604220",
@@ -222,7 +224,7 @@
     {
       "name": "スーパーカー・スポーツ",
       "post_count": 5,
-      "total_views": 22780,
+      "total_views": 22783,
       "total_replies": 185,
       "posts": [
         "18119639798122535",
@@ -235,7 +237,7 @@
     {
       "name": "EV・テスラ",
       "post_count": 7,
-      "total_views": 109060,
+      "total_views": 109081,
       "total_replies": 171,
       "posts": [
         "18040494293891183",
@@ -250,7 +252,7 @@
     {
       "name": "軽自動車",
       "post_count": 11,
-      "total_views": 73783,
+      "total_views": 73798,
       "total_replies": 165,
       "posts": [
         "17924992665531489",
@@ -269,7 +271,7 @@
     {
       "name": "ミニバン・ファミリー",
       "post_count": 7,
-      "total_views": 114502,
+      "total_views": 114514,
       "total_replies": 149,
       "posts": [
         "18142096996725879",
@@ -284,7 +286,7 @@
     {
       "name": "セダン・その他",
       "post_count": 2,
-      "total_views": 27245,
+      "total_views": 27275,
       "total_replies": 79,
       "posts": [
         "17982243338921102",
@@ -293,10 +295,11 @@
     },
     {
       "name": "SUV・クロカン",
-      "post_count": 3,
-      "total_views": 6969,
-      "total_replies": 50,
+      "post_count": 4,
+      "total_views": 6972,
+      "total_replies": 51,
       "posts": [
+        "18202095115403614",
         "17955604968051279",
         "18098518094651580",
         "18166536322471263"
@@ -305,7 +308,7 @@
     {
       "name": "車中泊・バン",
       "post_count": 3,
-      "total_views": 13365,
+      "total_views": 13367,
       "total_replies": 9,
       "posts": [
         "18105692027544304",
@@ -316,18 +319,25 @@
   ],
   "queue": [
     {
-      "date": "2026-12-30 08:00",
-      "weekday": "水",
-      "title": "今年一番盛り上がった車の話題",
-      "status": "予約済み",
-      "media": "画像（未着）"
-    },
-    {
       "date": "2026-12-31 08:00",
       "weekday": "木",
       "title": "今年最後のドライブ",
       "status": "予約済み",
       "media": "画像（未着）"
+    },
+    {
+      "date": "2027-01-01 08:00",
+      "weekday": "金",
+      "title": "日本カー・オブ・ザ・イヤー、エルグランドで納得ですか？",
+      "status": "予約済み",
+      "media": "画像"
+    },
+    {
+      "date": "2027-01-02 08:00",
+      "weekday": "土",
+      "title": "アイドリングストップ、なくなってほしいですか？",
+      "status": "予約済み",
+      "media": "画像"
     },
     {
       "date": "2027-01-04 08:00",
