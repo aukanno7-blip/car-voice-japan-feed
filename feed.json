@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-31T12:31:41.502108+09:00",
+  "generated_at": "2026-12-31T21:32:16.959030+09:00",
   "source": "Threads @car_voice_japan 公式インサイト取り込み",
-  "followers": 169,
+  "followers": 171,
   "latest": [
     {
       "id": "18142539067646296",
       "title": "ジムニーノマド、引き当たりました🚙",
       "posted_at": "2026-12-31 10:58",
-      "views": 1966,
-      "replies": 5,
-      "likes": 12,
+      "views": 27379,
+      "replies": 34,
+      "likes": 74,
       "url": "https://www.threads.net/t/18142539067646296",
       "lounge": "ジムニー"
     },
@@ -17,7 +17,7 @@
       "id": "18185418037443855",
       "title": "今年最後のドライブ、どこへ行きますか？",
       "posted_at": "2026-12-31 08:01",
-      "views": 203,
+      "views": 228,
       "replies": 0,
       "likes": 0,
       "url": "https://www.threads.net/t/18185418037443855",
@@ -27,7 +27,7 @@
       "id": "18202095115403614",
       "title": "「年収◯◯万円でアルファード・ランクル・レクサスって正直無謀？」💰🚗",
       "posted_at": "2026-12-30 12:00",
-      "views": 21,
+      "views": 32,
       "replies": 1,
       "likes": 0,
       "url": "https://www.threads.net/t/18202095115403614",
@@ -37,7 +37,7 @@
       "id": "17960595555035729",
       "title": "https://car-voice-japan.com/income-car-check/",
       "posted_at": "2026-12-30 12:00",
-      "views": 5,
+      "views": 14,
       "replies": 0,
       "likes": 0,
       "url": "https://www.threads.net/t/17960595555035729",
@@ -47,7 +47,7 @@
       "id": "17960831661342607",
       "title": "今年一番盛り上がった車の話題、何でしたか？",
       "posted_at": "2026-12-30 08:37",
-      "views": 1307,
+      "views": 1321,
       "replies": 7,
       "likes": 3,
       "url": "https://www.threads.net/t/17960831661342607",
@@ -57,7 +57,7 @@
       "id": "18134181322867133",
       "title": "スズキの歴代ナンバーワン、1台だけ選ぶならどれですか？",
       "posted_at": "2026-12-29 08:00",
-      "views": 2127,
+      "views": 2136,
       "replies": 19,
       "likes": 10,
       "url": "https://www.threads.net/t/18134181322867133",
@@ -68,8 +68,8 @@
     {
       "name": "オーナーの声",
       "post_count": 110,
-      "total_views": 495143,
-      "total_replies": 2269,
+      "total_views": 495471,
+      "total_replies": 2271,
       "posts": [
         "18185418037443855",
         "17960595555035729",
@@ -186,7 +186,7 @@
     {
       "name": "日本車vs輸入車",
       "post_count": 3,
-      "total_views": 48011,
+      "total_views": 48023,
       "total_replies": 748,
       "posts": [
         "18122904551052718",
@@ -197,8 +197,8 @@
     {
       "name": "ジムニー",
       "post_count": 11,
-      "total_views": 66411,
-      "total_replies": 418,
+      "total_views": 91884,
+      "total_replies": 447,
       "posts": [
         "18142539067646296",
         "18114607864929282",
@@ -216,7 +216,7 @@
     {
       "name": "光岡",
       "post_count": 2,
-      "total_views": 14321,
+      "total_views": 14329,
       "total_replies": 248,
       "posts": [
         "18077481659604220",
@@ -226,7 +226,7 @@
     {
       "name": "スーパーカー・スポーツ",
       "post_count": 5,
-      "total_views": 22802,
+      "total_views": 22809,
       "total_replies": 185,
       "posts": [
         "18119639798122535",
@@ -239,8 +239,8 @@
     {
       "name": "EV・テスラ",
       "post_count": 7,
-      "total_views": 109126,
-      "total_replies": 171,
+      "total_views": 109155,
+      "total_replies": 169,
       "posts": [
         "18040494293891183",
         "18102023288414388",
@@ -254,7 +254,7 @@
     {
       "name": "軽自動車",
       "post_count": 11,
-      "total_views": 73815,
+      "total_views": 73831,
       "total_replies": 165,
       "posts": [
         "17924992665531489",
@@ -273,7 +273,7 @@
     {
       "name": "ミニバン・ファミリー",
       "post_count": 7,
-      "total_views": 114545,
+      "total_views": 114566,
       "total_replies": 149,
       "posts": [
         "18142096996725879",
@@ -288,7 +288,7 @@
     {
       "name": "セダン・その他",
       "post_count": 2,
-      "total_views": 27309,
+      "total_views": 27324,
       "total_replies": 79,
       "posts": [
         "17982243338921102",
@@ -298,7 +298,7 @@
     {
       "name": "SUV・クロカン",
       "post_count": 4,
-      "total_views": 6997,
+      "total_views": 7009,
       "total_replies": 51,
       "posts": [
         "18202095115403614",
@@ -310,7 +310,7 @@
     {
       "name": "車中泊・バン",
       "post_count": 3,
-      "total_views": 13367,
+      "total_views": 13368,
       "total_replies": 9,
       "posts": [
         "18105692027544304",
@@ -331,6 +331,13 @@
       "date": "2027-01-02 08:00",
       "weekday": "土",
       "title": "アイドリングストップ、なくなってほしいですか？",
+      "status": "予約済み",
+      "media": "画像"
+    },
+    {
+      "date": "2027-01-03 08:00",
+      "weekday": "日",
+      "title": "N-BOX、選んだ決め手は何ですか？",
       "status": "予約済み",
       "media": "画像"
     },
