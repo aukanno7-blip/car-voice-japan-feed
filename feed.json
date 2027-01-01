@@ -1,15 +1,25 @@
 {
-  "generated_at": "2026-12-31T21:32:16.959030+09:00",
+  "generated_at": "2027-01-01T12:31:11.473316+09:00",
   "source": "Threads @car_voice_japan 公式インサイト取り込み",
   "followers": 171,
   "latest": [
     {
+      "id": "18007200057030616",
+      "title": "日本カー・オブ・ザ・イヤー、エルグランドで納得ですか？",
+      "posted_at": "2027-01-01 08:00",
+      "views": 2711,
+      "replies": 19,
+      "likes": 29,
+      "url": "https://www.threads.net/t/18007200057030616",
+      "lounge": "オーナーの声"
+    },
+    {
       "id": "18142539067646296",
       "title": "ジムニーノマド、引き当たりました🚙",
       "posted_at": "2026-12-31 10:58",
-      "views": 27379,
-      "replies": 34,
-      "likes": 74,
+      "views": 40704,
+      "replies": 36,
+      "likes": 84,
       "url": "https://www.threads.net/t/18142539067646296",
       "lounge": "ジムニー"
     },
@@ -17,7 +27,7 @@
       "id": "18185418037443855",
       "title": "今年最後のドライブ、どこへ行きますか？",
       "posted_at": "2026-12-31 08:01",
-      "views": 228,
+      "views": 237,
       "replies": 0,
       "likes": 0,
       "url": "https://www.threads.net/t/18185418037443855",
@@ -27,7 +37,7 @@
       "id": "18202095115403614",
       "title": "「年収◯◯万円でアルファード・ランクル・レクサスって正直無謀？」💰🚗",
       "posted_at": "2026-12-30 12:00",
-      "views": 32,
+      "views": 40,
       "replies": 1,
       "likes": 0,
       "url": "https://www.threads.net/t/18202095115403614",
@@ -37,7 +47,7 @@
       "id": "17960595555035729",
       "title": "https://car-voice-japan.com/income-car-check/",
       "posted_at": "2026-12-30 12:00",
-      "views": 14,
+      "views": 21,
       "replies": 0,
       "likes": 0,
       "url": "https://www.threads.net/t/17960595555035729",
@@ -47,30 +57,21 @@
       "id": "17960831661342607",
       "title": "今年一番盛り上がった車の話題、何でしたか？",
       "posted_at": "2026-12-30 08:37",
-      "views": 1321,
+      "views": 1330,
       "replies": 7,
       "likes": 3,
       "url": "https://www.threads.net/t/17960831661342607",
-      "lounge": "オーナーの声"
-    },
-    {
-      "id": "18134181322867133",
-      "title": "スズキの歴代ナンバーワン、1台だけ選ぶならどれですか？",
-      "posted_at": "2026-12-29 08:00",
-      "views": 2136,
-      "replies": 19,
-      "likes": 10,
-      "url": "https://www.threads.net/t/18134181322867133",
       "lounge": "オーナーの声"
     }
   ],
   "lounges": [
     {
       "name": "オーナーの声",
-      "post_count": 110,
-      "total_views": 495471,
-      "total_replies": 2271,
+      "post_count": 111,
+      "total_views": 498442,
+      "total_replies": 2291,
       "posts": [
+        "18007200057030616",
         "18185418037443855",
         "17960595555035729",
         "17960831661342607",
@@ -186,7 +187,7 @@
     {
       "name": "日本車vs輸入車",
       "post_count": 3,
-      "total_views": 48023,
+      "total_views": 48033,
       "total_replies": 748,
       "posts": [
         "18122904551052718",
@@ -197,8 +198,8 @@
     {
       "name": "ジムニー",
       "post_count": 11,
-      "total_views": 91884,
-      "total_replies": 447,
+      "total_views": 105231,
+      "total_replies": 449,
       "posts": [
         "18142539067646296",
         "18114607864929282",
@@ -216,7 +217,7 @@
     {
       "name": "光岡",
       "post_count": 2,
-      "total_views": 14329,
+      "total_views": 14334,
       "total_replies": 248,
       "posts": [
         "18077481659604220",
@@ -226,7 +227,7 @@
     {
       "name": "スーパーカー・スポーツ",
       "post_count": 5,
-      "total_views": 22809,
+      "total_views": 22822,
       "total_replies": 185,
       "posts": [
         "18119639798122535",
@@ -239,7 +240,7 @@
     {
       "name": "EV・テスラ",
       "post_count": 7,
-      "total_views": 109155,
+      "total_views": 109197,
       "total_replies": 169,
       "posts": [
         "18040494293891183",
@@ -254,7 +255,7 @@
     {
       "name": "軽自動車",
       "post_count": 11,
-      "total_views": 73831,
+      "total_views": 73839,
       "total_replies": 165,
       "posts": [
         "17924992665531489",
@@ -273,7 +274,7 @@
     {
       "name": "ミニバン・ファミリー",
       "post_count": 7,
-      "total_views": 114566,
+      "total_views": 114579,
       "total_replies": 149,
       "posts": [
         "18142096996725879",
@@ -288,7 +289,7 @@
     {
       "name": "セダン・その他",
       "post_count": 2,
-      "total_views": 27324,
+      "total_views": 27338,
       "total_replies": 79,
       "posts": [
         "17982243338921102",
@@ -298,7 +299,7 @@
     {
       "name": "SUV・クロカン",
       "post_count": 4,
-      "total_views": 7009,
+      "total_views": 7018,
       "total_replies": 51,
       "posts": [
         "18202095115403614",
@@ -310,7 +311,7 @@
     {
       "name": "車中泊・バン",
       "post_count": 3,
-      "total_views": 13368,
+      "total_views": 13370,
       "total_replies": 9,
       "posts": [
         "18105692027544304",
@@ -320,13 +321,6 @@
     }
   ],
   "queue": [
-    {
-      "date": "2027-01-01 08:00",
-      "weekday": "金",
-      "title": "日本カー・オブ・ザ・イヤー、エルグランドで納得ですか？",
-      "status": "予約済み",
-      "media": "画像"
-    },
     {
       "date": "2027-01-02 08:00",
       "weekday": "土",
@@ -345,6 +339,13 @@
       "date": "2027-01-04 08:00",
       "weekday": "月",
       "title": "三菱歴代ナンバーワン",
+      "status": "予約済み",
+      "media": "画像"
+    },
+    {
+      "date": "2027-01-05 08:00",
+      "weekday": "火",
+      "title": "ダッシュボードのぬいぐるみ、違反になるって知ってましたか？",
       "status": "予約済み",
       "media": "画像"
     }
